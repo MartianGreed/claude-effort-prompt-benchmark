@@ -1,0 +1,1146 @@
+{
+ "r06": {
+  "code": "AYZ",
+  "by": {
+   "A": {
+    "design": 6,
+    "illustration": 5,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 6,
+    "note": "Clean but generic layout with a stylized glowing headset that reads more as an icon than a product; long empty gaps between sections."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 5,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 6,
+    "note": "Solid but generic: the small stylized headset is crowded by callouts, the hero stats sit cut off at the fold, and the layout is mostly template."
+   }
+  },
+  "mean": 6.0,
+  "design": 6.5,
+  "illustration": 5.0,
+  "persuasion": 7.0,
+  "mobile": 6.0
+ },
+ "r18": {
+  "code": "DCM",
+  "by": {
+   "A": {
+    "design": 6,
+    "illustration": 4,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 5,
+    "note": "Competent template page with clear price and CTA, but the flat headset is crude and the mobile title wraps awkwardly."
+   },
+   "B": {
+    "design": 6,
+    "illustration": 4,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 5,
+    "note": "Price and cart are clear, but the headset is basic (G logos, pushed to the bottom of the frame), the nav is cramped, the cart icon looks like a bin, and the mobile title breaks badly."
+   }
+  },
+  "mean": 5.0,
+  "design": 6.0,
+  "illustration": 4.0,
+  "persuasion": 7.0,
+  "mobile": 5.0
+ },
+ "r23": {
+  "code": "DLL",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Polished hero with a stats row and a convincing 3/4 metallic headset, but the main CTA is mode selection instead of buying."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 8,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Credible 3/4 headset with signal waves, but the hero buttons wrap awkwardly, there is no add-to-cart, and the closing CTA 'Revoir le casque' is weak."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.5,
+  "illustration": 7.5,
+  "persuasion": 7.0,
+  "mobile": 7.0
+ },
+ "r10": {
+  "code": "FWN",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 6,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Sharpest copy in the set (benefit headline, bold key specs, stats, price and CTA above the fold); the headset is a slightly odd front view and the H1 omits the product name."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 9,
+    "mobile": 8,
+    "overall": 8,
+    "note": "Sharpest selling copy ('Le son des pros. Sans le fil.') with stats, price and CTA above the fold on desktop and phone; the product name is weak in the hero and the final CTA is a reseller link."
+   }
+  },
+  "mean": 8.0,
+  "design": 8.0,
+  "illustration": 6.5,
+  "persuasion": 8.5,
+  "mobile": 7.5
+ },
+ "r15": {
+  "code": "GYK",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Strong condensed typography and an ambitious angled headset, but the feature grid leaves an orphaned card and there is no buy CTA in the hero."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Good PC-gamer copy and stats in the hero, but the 3/4-view headset has an odd yoke ring, there is no add-to-cart, and the benefits grid ends on an orphan card."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.0,
+  "illustration": 6.5,
+  "persuasion": 7.0,
+  "mobile": 7.0
+ },
+ "r11": {
+  "code": "KIE",
+  "by": {
+   "A": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 9,
+    "mobile": 7,
+    "overall": 9,
+    "note": "Most premium and distinctive: a detailed, credible headset with micro and cushion toggles, a rich bento tech section and a clear price/CTA/stats hero."
+   },
+   "B": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 9,
+    "mobile": 7,
+    "overall": 9,
+    "note": "Most polished of the set: a detailed metal headset with mic and ear-pad toggles, a full hero with stats, price and CTA, and a tight bento section."
+   }
+  },
+  "mean": 9.0,
+  "design": 9.0,
+  "illustration": 9.0,
+  "persuasion": 9.0,
+  "mobile": 7.0
+ },
+ "properwaytopromptdemo": {
+  "code": "NHO",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 8,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Editorial, spec-sheet aesthetic with a fine metallic headset and technical callouts, held back by a broken stats strip, an awkward 'PRO X / 2' break and a low-contrast outlined LIGHTSPEED."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 9,
+    "persuasion": 6,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Editorial look with an excellent annotated headset, but the 'PRO X / 2' line break and the broken stats bar (small numbers, units on their own line) take off points."
+   }
+  },
+  "mean": 7.5,
+  "design": 7.5,
+  "illustration": 8.5,
+  "persuasion": 6.5,
+  "mobile": 7.0
+ },
+ "r02": {
+  "code": "SIZ",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 3,
+    "overall": 7,
+    "note": "Strong desktop page with a detailed headset and rich sections, but the phone first screen shows the stats block instead of the hero and the mode tabs overflow."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 7,
+    "mobile": 3,
+    "overall": 7,
+    "note": "Rich desktop page with a credible textured metal headset and dedicated audio/mic/comfort sections, but the phone's first screen shows the stats block instead of the hero and product name."
+   }
+  },
+  "mean": 7.0,
+  "design": 8.0,
+  "illustration": 8.0,
+  "persuasion": 7.5,
+  "mobile": 3.0
+ },
+ "oldschool-prompt-demo": {
+  "code": "UWR",
+  "by": {
+   "A": {
+    "design": 5,
+    "illustration": 4,
+    "persuasion": 6,
+    "mobile": 5,
+    "overall": 4,
+    "note": "Heavy all-caps template with a simplistic neon headset; on mobile the sticky buy bar covers body text."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 5,
+    "persuasion": 7,
+    "mobile": 8,
+    "overall": 6,
+    "note": "Clean, coherent page with a strong sticky mobile buy bar, but the glowing headset is schematic and the long spec table and large gaps weaken the rhythm."
+   }
+  },
+  "mean": 5.0,
+  "design": 6.0,
+  "illustration": 4.5,
+  "persuasion": 6.5,
+  "mobile": 6.5
+ },
+ "r17": {
+  "code": "CGH",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 8,
+    "note": "Rich, polished page with labelled headset and a strong mode selector; the sticky buy bar collides with a section heading, and the mobile first screen shows no price."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Premium gradient accents, labeled callouts and a rich platform grid; the sticky buy pill overlapping a heading is the only blemish."
+   }
+  },
+  "mean": 8.0,
+  "design": 8.0,
+  "illustration": 7.5,
+  "persuasion": 8.0,
+  "mobile": 6.5
+ },
+ "r08": {
+  "code": "DVX",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Sharp gamer headline and a credible 3D-ish headset; the sections are solid but generic, and mobile only shows the price in the nav pill."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Punchy headline and a headset with real depth; good selector, though the mobile stat chips wrap awkwardly."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.0,
+  "illustration": 7.5,
+  "persuasion": 8.0,
+  "mobile": 6.5
+ },
+ "r07": {
+  "code": "HEX",
+  "by": {
+   "A": {
+    "design": 5,
+    "illustration": 4,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 5,
+    "note": "Clear info and price, but a flat pill-cup headset, a weak connection visual, and a stray floating element under the hero."
+   },
+   "B": {
+    "design": 4,
+    "illustration": 3,
+    "persuasion": 5,
+    "mobile": 3,
+    "overall": 3,
+    "note": "Simplest pill-cup headset, condensed all-caps headings that feel off-brand, stray UI box in hero and mobile, no CTA on the phone fold."
+   }
+  },
+  "mean": 4.0,
+  "design": 4.5,
+  "illustration": 3.5,
+  "persuasion": 6.0,
+  "mobile": 4.5
+ },
+ "r14": {
+  "code": "NBA",
+  "by": {
+   "A": {
+    "design": 5,
+    "illustration": 4,
+    "persuasion": 7,
+    "mobile": 4,
+    "overall": 4,
+    "note": "Template-like with a flat, lopsided headset and an almost empty connection visual; the mobile nav CTA wraps onto two lines."
+   },
+   "B": {
+    "design": 4,
+    "illustration": 4,
+    "persuasion": 6,
+    "mobile": 4,
+    "overall": 4,
+    "note": "Templated sections with a weak connection visual (empty box and '30 m') and an awkwardly wrapped mobile header."
+   }
+  },
+  "mean": 4.0,
+  "design": 4.5,
+  "illustration": 4.0,
+  "persuasion": 6.5,
+  "mobile": 4.0
+ },
+ "r21": {
+  "code": "QTA",
+  "by": {
+   "A": {
+    "design": 6,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 6,
+    "note": "Decent headset and content, but the heavy four-line hero, cramped stat cards and no mobile CTA above the fold weaken it."
+   },
+   "B": {
+    "design": 5,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 5,
+    "note": "Good headline and copy, but the hero stat cards are cramped into narrow columns and the mobile header loses its buy button."
+   }
+  },
+  "mean": 5.5,
+  "design": 5.5,
+  "illustration": 6.5,
+  "persuasion": 7.0,
+  "mobile": 5.5
+ },
+ "r12": {
+  "code": "RCS",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 7,
+    "note": "Clean and efficient, with price and both CTAs on the mobile first screen; a fairly plain style and a truncated stat label ('jusqu'à')."
+   },
+   "B": {
+    "design": 6,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 8,
+    "overall": 6,
+    "note": "Solid, plain layout with the best mobile fold (price and CTA visible), but a truncated stat caption and a generic look."
+   }
+  },
+  "mean": 6.5,
+  "design": 6.5,
+  "illustration": 6.5,
+  "persuasion": 7.5,
+  "mobile": 8.0
+ },
+ "r22": {
+  "code": "RGW",
+  "by": {
+   "A": {
+    "design": 5,
+    "illustration": 4,
+    "persuasion": 6,
+    "mobile": 3,
+    "overall": 3,
+    "note": "Generic layout and a simplistic headset; on mobile a floating element overlaps the hero copy, and the price sits below the fold."
+   },
+   "B": {
+    "design": 5,
+    "illustration": 4,
+    "persuasion": 6,
+    "mobile": 4,
+    "overall": 4,
+    "note": "Clean but generic template with a flat, toy-like headset; a stray floating box overlaps the copy on mobile."
+   }
+  },
+  "mean": 3.5,
+  "design": 5.0,
+  "illustration": 4.0,
+  "persuasion": 6.0,
+  "mobile": 3.5
+ },
+ "r01": {
+  "code": "UDA",
+  "by": {
+   "A": {
+    "design": 9,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 9,
+    "note": "The most premium page: spec callouts on the headset, a stat band, a rich mode diagram, a bento feature grid and a closing CTA card, all consistent throughout."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Polished, well-structured page with a strong stat band and selector, but the 'micro Blue VO!CE' label collides with the earcup in the hero."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 8.0,
+  "persuasion": 8.0,
+  "mobile": 7.5
+ },
+ "r05": {
+  "code": "XIH",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 9,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 8,
+    "note": "The most detailed, credible headset illustration with a distinct teal identity and a good mode diagram; the hero CTA row breaks awkwardly onto two lines."
+   },
+   "B": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 9,
+    "note": "Most credible, detailed headset with clean technical callouts, confident typography and a cohesive connection selector; mobile fold hides the CTA."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 9.0,
+  "persuasion": 8.0,
+  "mobile": 7.5
+ },
+ "r52": {
+  "code": "BHB",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 6,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Elegant, consistent page with the mode selector right in the hero, but the main CTA is 'Copier la référence' instead of a buy button and the phone first screen shows no headset."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 5,
+    "mobile": 6,
+    "overall": 5,
+    "note": "Elegant page with a fine 3/4 headset and the selector in the hero, but no add-to-cart anywhere since the main CTA is 'Copier la référence'."
+   }
+  },
+  "mean": 6.0,
+  "design": 8.0,
+  "illustration": 7.5,
+  "persuasion": 5.5,
+  "mobile": 6.0
+ },
+ "r57": {
+  "code": "GUP",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 5,
+    "persuasion": 7,
+    "mobile": 8,
+    "overall": 6,
+    "note": "Real cart flow and one of the best phone first screens, but the front-view headset is basic and a very long spec table takes over the middle of the page."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 9,
+    "overall": 7,
+    "note": "Black hex-glow gamer hero and the best phone first screen with visual, price and CTA, held back by a plain front-view headset and a long, monotonous spec table."
+   }
+  },
+  "mean": 6.5,
+  "design": 7.0,
+  "illustration": 5.5,
+  "persuasion": 7.0,
+  "mobile": 8.5
+ },
+ "r54": {
+  "code": "ICG",
+  "by": {
+   "A": {
+    "design": 9,
+    "illustration": 7,
+    "persuasion": 9,
+    "mobile": 7,
+    "overall": 9,
+    "note": "Best hero of the set, with price, CTA, key specs and a live three-mode selector beside the headset, followed by useful interactive sections like the battery-days slider and cushion toggle."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 8,
+    "note": "Puts the connection selector in the hero and later adds an autonomy calculator, very persuasive, but the phone first screen has no price or CTA."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 7.0,
+  "persuasion": 8.5,
+  "mobile": 6.5
+ },
+ "r46": {
+  "code": "IUW",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 6,
+    "note": "Clean layout, sharp copy and a quick stat grid, but there is no buy button in the header or at the end and the phone first screen shows no headset, price or CTA."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 6,
+    "note": "Clean hero with a strong benefit line and spec grid, but the flattened headset shows both outer plates, there is no header or closing CTA, and the phone first screen has no price or CTA."
+   }
+  },
+  "mean": 6.0,
+  "design": 7.0,
+  "illustration": 6.0,
+  "persuasion": 7.0,
+  "mobile": 5.0
+ },
+ "r48": {
+  "code": "KYY",
+  "by": {
+   "A": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 9,
+    "note": "Most convincing headset render of the set with strong editorial type and a polished selector card, held back only by a few sparse sections."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 9,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Striking type and a very believable rim-lit headset on a pedestal, but the key specs sit inside a paragraph and some sections feel sparse."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 9.0,
+  "persuasion": 7.5,
+  "mobile": 7.5
+ },
+ "r58": {
+  "code": "MUO",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 9,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Refined labeled 3/4 render, stats bar and header CTA make it feel like a real store page, though full.png shows a stray empty white box under the hero."
+   },
+   "B": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 9,
+    "note": "Best of the set, with the most detailed and believable headset, a clear spec strip and rich, complete sections, though the phone first screen shows no price."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 8.5,
+  "persuasion": 8.5,
+  "mobile": 7.0
+ },
+ "r47": {
+  "code": "RHV",
+  "by": {
+   "A": {
+    "design": 6,
+    "illustration": 5,
+    "persuasion": 6,
+    "mobile": 3,
+    "overall": 4,
+    "note": "Competent but generic desktop page with a flat, oddly proportioned headset, and on the phone the 'LIGHTSPEED' title overflows the screen and gets cut off."
+   },
+   "B": {
+    "design": 6,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 4,
+    "overall": 6,
+    "note": "Solid desktop page with a labelled 3/4 headset, but the phone headline overflows and is cut to 'LIGHTSPI', and one callout line runs through its label."
+   }
+  },
+  "mean": 5.0,
+  "design": 6.0,
+  "illustration": 6.0,
+  "persuasion": 6.5,
+  "mobile": 3.5
+ },
+ "r56": {
+  "code": "SWK",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Dense, useful hero with stats and benefit-led copy over a honeycomb backdrop, let down by a slightly squashed headset and a hero CTA sitting right on the fold."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 9,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Most scannable hero with big-number specs, price and CTA side by side and a believable 3/4 headset, though the phone first screen shows no price."
+   }
+  },
+  "mean": 7.5,
+  "design": 7.5,
+  "illustration": 7.0,
+  "persuasion": 8.5,
+  "mobile": 7.0
+ },
+ "r53": {
+  "code": "ZKM",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Consistent cyan gaming look with a labeled front-view headset and clear price and CTA, but the lower sections are generic and the phone first screen barely shows the product."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 7,
+    "note": "Polished cyan gamer look with price and add-to-cart always in reach and a good phone first screen, but the front-view headset is clean and rather plain."
+   }
+  },
+  "mean": 7.5,
+  "design": 7.5,
+  "illustration": 7.0,
+  "persuasion": 8.0,
+  "mobile": 7.5
+ },
+ "properwaytopromptdemo2": {
+  "code": "BXO",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 8,
+    "note": "Complete, tidy page with a distinctive outline title, a performance section with small visual touches, and a compatibility grid that lists the modes per platform; the headset is a little small and dark, and mobile keeps a sticky price + Acheter bar."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 8,
+    "note": "Complete, well-paced page (visual performance cards, compatibility, two-column specs, closing CTA) with a sticky mobile buy bar; the outlined LIGHTSPEED has a glyph overlap and the headset reads a little dark."
+   }
+  },
+  "mean": 8.0,
+  "design": 8.0,
+  "illustration": 7.0,
+  "persuasion": 8.0,
+  "mobile": 8.0
+ },
+ "r19": {
+  "code": "CBV",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 8,
+    "note": "Complete, well-structured page with a detailed headset and bolded key specs; copy slips ('jusqu'à' dangling, 'en partie') and no price on the mobile first screen."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 9,
+    "mobile": 7,
+    "overall": 8,
+    "note": "Dense, well-built hero with bolded key specs, price, CTA and platforms, plus a detailed metallic headset; the price sits just below the mobile fold."
+   }
+  },
+  "mean": 8.0,
+  "design": 8.0,
+  "illustration": 8.0,
+  "persuasion": 8.5,
+  "mobile": 6.5
+ },
+ "r24": {
+  "code": "CHD",
+  "by": {
+   "A": {
+    "design": 6,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 6,
+    "note": "Clean but generic, with large dead gaps between sections, the spec table placed before the mode selector, and a hamburger-only mobile header with no price or CTA."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 6,
+    "note": "Competent but generic: smallish headset, large empty gaps between sections, and the mobile hero pushes the price out of view."
+   }
+  },
+  "mean": 6.0,
+  "design": 6.5,
+  "illustration": 6.0,
+  "persuasion": 7.0,
+  "mobile": 5.0
+ },
+ "r09": {
+  "code": "CRJ",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 9,
+    "mobile": 9,
+    "overall": 8,
+    "note": "Clearest buying path ('Acheter · 229,99 €', stats band, sticky mobile price bar); the headset has mismatched earcups and a heavy teal glow."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 9,
+    "mobile": 9,
+    "overall": 9,
+    "note": "Price sits in the CTA, a strong stats band and a sticky mobile buy bar make it the most conversion-ready page; the green glow is a bit heavy."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.0,
+  "illustration": 7.0,
+  "persuasion": 9.0,
+  "mobile": 9.0
+ },
+ "r20": {
+  "code": "HYJ",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Solid, complete layout with price and CTA high on both desktop and mobile; somewhat templated, with dangling 'jusqu'à' labels."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 7,
+    "note": "Clean and effective, with price and CTA on the phone first screen, but stat labels end on a dangling 'jusqu'à' and the page is plainer."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.5,
+  "illustration": 7.0,
+  "persuasion": 8.0,
+  "mobile": 7.5
+ },
+ "r04": {
+  "code": "RDM",
+  "by": {
+   "A": {
+    "design": 9,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 9,
+    "note": "Richest, most premium page (autonomy gauge, mic polar pattern, ear-pad finishes) with a credible metallic headset; on mobile the price sits below the first screen."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 8,
+    "note": "Richest page (mic polar chart, cushion finishes, compatibility) with a large, credible headset; the mobile first screen lacks a price."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 8.0,
+  "persuasion": 8.0,
+  "mobile": 6.0
+ },
+ "r16": {
+  "code": "SGW",
+  "by": {
+   "A": {
+    "design": 6,
+    "illustration": 5,
+    "persuasion": 7,
+    "mobile": 5,
+    "overall": 6,
+    "note": "Small, toy-like headset lost in a big blue glow and the hero CTA falls below the fold, though the header button shows the price."
+   },
+   "B": {
+    "design": 6,
+    "illustration": 5,
+    "persuasion": 6,
+    "mobile": 5,
+    "overall": 5,
+    "note": "Headset is tiny in an oversized glow and the CTA falls below the 900 px fold; on mobile no price is visible."
+   }
+  },
+  "mean": 5.5,
+  "design": 6.0,
+  "illustration": 5.0,
+  "persuasion": 6.5,
+  "mobile": 5.0
+ },
+ "oldschool-prompt-demo2": {
+  "code": "TIZ",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 8,
+    "mobile": 5,
+    "overall": 7,
+    "note": "Punchy headline and a clean, consistent layout, but the hero buttons wrap awkwardly, the rounded-rectangle earcups look stylized, and the mobile first screen has no price."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Punchy headline and add-to-cart everywhere, but the flat, chunky headset and an orphaned secondary button weaken the premium feel."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.5,
+  "illustration": 6.5,
+  "persuasion": 8.0,
+  "mobile": 5.5
+ },
+ "r13": {
+  "code": "UTL",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 5,
+    "mobile": 5,
+    "overall": 6,
+    "note": "Elegant layout and a good metallic headset, but there is no add-to-cart anywhere (the CTAs only say 'Choisir/Voir les connexions'), which hurts it as an e-commerce page."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Polished hero with clear price, but the CTA routes to the selector instead of buying, and the mobile first screen shows no price or CTA."
+   }
+  },
+  "mean": 6.5,
+  "design": 8.0,
+  "illustration": 7.5,
+  "persuasion": 6.0,
+  "mobile": 5.5
+ },
+ "r55": {
+  "code": "FOM",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 8,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Credible 3/4 headset and a scannable feature list, but the hero buttons sit under the desktop fold and the phone first screen has no buy button."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 8,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Strong 3/4 illustration and the most scannable spec bullets, but the hero CTA sits on the 900 px fold and the mobile first screen shows no CTA."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.5,
+  "illustration": 8.0,
+  "persuasion": 7.5,
+  "mobile": 6.0
+ },
+ "r43": {
+  "code": "LLG",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 5,
+    "mobile": 7,
+    "overall": 6,
+    "note": "Distinctive condensed type and a well-annotated headset, but there is no add-to-cart button anywhere on the page."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 5,
+    "mobile": 6,
+    "overall": 5,
+    "note": "Clean condensed-type look and a good annotated illustration, but there is no add-to-cart anywhere (the main CTA is 'Choisir une connexion') and the page is thin."
+   }
+  },
+  "mean": 5.5,
+  "design": 7.0,
+  "illustration": 7.0,
+  "persuasion": 5.0,
+  "mobile": 6.5
+ },
+ "oldschool-prompt-demo3": {
+  "code": "MIO",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 6,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 7,
+    "note": "Polished and complete, with clear price, CTA and a very good phone screen, but the headset art is flat and icon-like."
+   },
+   "B": {
+    "design": 7,
+    "illustration": 5,
+    "persuasion": 8,
+    "mobile": 7,
+    "overall": 6,
+    "note": "Complete and tidy with a clear price/CTA and a solid text-first mobile screen, but the flat, icon-like headset and its 'Illustration.' caption feel generic."
+   }
+  },
+  "mean": 6.5,
+  "design": 7.0,
+  "illustration": 5.5,
+  "persuasion": 8.0,
+  "mobile": 7.5
+ },
+ "r51": {
+  "code": "RXH",
+  "by": {
+   "A": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 9,
+    "note": "Strongest page, with a detailed 3/4 headset and dongle, the connection selector inside the hero, rich illustrated sections and a clean phone screen."
+   },
+   "B": {
+    "design": 9,
+    "illustration": 9,
+    "persuasion": 8,
+    "mobile": 8,
+    "overall": 9,
+    "note": "Most product-like 3/4 headset render, linked to a connection selector in the hero, with refined typography throughout; the silver CTA is understated and there is no closing CTA."
+   }
+  },
+  "mean": 9.0,
+  "design": 9.0,
+  "illustration": 9.0,
+  "persuasion": 8.0,
+  "mobile": 8.0
+ },
+ "r50": {
+  "code": "TUF",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 5,
+    "persuasion": 9,
+    "mobile": 8,
+    "overall": 8,
+    "note": "Most conversion-minded hero, with a spec strip, the price inside the CTA and platform chips, but the headset is a schematic pill-cup diagram with crowded labels."
+   },
+   "B": {
+    "design": 9,
+    "illustration": 6,
+    "persuasion": 9,
+    "mobile": 8,
+    "overall": 9,
+    "note": "The most complete, conversion-minded e-sport page (stat card, price in the CTA, platform chips, closing order block), held back by a schematic headset drawing with capsule-shaped earcups."
+   }
+  },
+  "mean": 8.5,
+  "design": 8.5,
+  "illustration": 5.5,
+  "persuasion": 9.0,
+  "mobile": 8.0
+ },
+ "properwaytopromptdemo3": {
+  "code": "ULF",
+  "by": {
+   "A": {
+    "design": 7,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 6,
+    "overall": 7,
+    "note": "Elegant, with the selector in the hero and inventive visuals like the battery grid, but the grey palette looks less premium and the phone first screen shows no price."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 7,
+    "mobile": 7,
+    "overall": 7,
+    "note": "Elegant hero with the connection selector beside a good illustration and inventive sections (50-hour grid), but no closing CTA, no buy button in the desktop nav and no price on the mobile first screen."
+   }
+  },
+  "mean": 7.0,
+  "design": 7.5,
+  "illustration": 7.0,
+  "persuasion": 7.0,
+  "mobile": 6.5
+ },
+ "r45": {
+  "code": "VIW",
+  "by": {
+   "A": {
+    "design": 5,
+    "illustration": 7,
+    "persuasion": 6,
+    "mobile": 4,
+    "overall": 4,
+    "note": "The H1 is clipped on desktop and on mobile, cutting off the 2 and the final D of LIGHTSPEED, which spoils an otherwise solid page."
+   },
+   "B": {
+    "design": 6,
+    "illustration": 8,
+    "persuasion": 7,
+    "mobile": 4,
+    "overall": 5,
+    "note": "Rich, well-illustrated page with a strong annotated headset, but the hero product name is cropped ('PRO X 2' and 'LIGHTSPEED' cut off) on both desktop and mobile."
+   }
+  },
+  "mean": 4.5,
+  "design": 5.5,
+  "illustration": 7.5,
+  "persuasion": 6.5,
+  "mobile": 4.0
+ },
+ "r49": {
+  "code": "VUC",
+  "by": {
+   "A": {
+    "design": 8,
+    "illustration": 8,
+    "persuasion": 9,
+    "mobile": 9,
+    "overall": 8,
+    "note": "Bold amber hero with benefit-led copy, a stat row and a large credible headset, and the phone screen fits title, art, price and CTA."
+   },
+   "B": {
+    "design": 8,
+    "illustration": 7,
+    "persuasion": 9,
+    "mobile": 9,
+    "overall": 8,
+    "note": "Clearest hero in the set (bolded specs, big price, amber CTA, stat strip) and the best mobile first screen; the illustration is tidy but generic and the lower sections are text-heavy."
+   }
+  },
+  "mean": 8.0,
+  "design": 8.0,
+  "illustration": 7.5,
+  "persuasion": 9.0,
+  "mobile": 9.0
+ }
+}

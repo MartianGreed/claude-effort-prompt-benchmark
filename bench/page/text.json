@@ -1,0 +1,30 @@
+{
+ "heroLede": "Trois prompts pour la même page produit, lancés trois fois par niveau d'effort, de low à max. Même modèle, même outil. Durée et coût viennent des journaux de sessions ; la qualité des pages est notée à l'aveugle.",
+ "qAutoFoot": "Toutes les pages réussissent tous les tests : sur ces critères, le prompt ne change rien. Les quelques chiffres « en trop » repérés sont des graduations de graphiques (0, 10, 20 m), pas des caractéristiques inventées.",
+ "qJudgeFoot": "Médiane par case ; chaque page reçoit la moyenne des deux relecteurs, qui notent ensemble les pages d'un même niveau d'effort. Les deux relecteurs sont d'accord à 1 point près sur 40 pages sur 44. Une capture ratée (sections encore masquées par une animation) a été refaite puis renotée.",
+ "vh1": "La qualité : le moderne gagne, l'old-school rattrape tard",
+ "vd1": "À l'aveugle, le prompt moderne obtient la meilleure note, ou l'égalité, à 4 niveaux d'effort sur 5 (7,5 à 8,5 sur 10). L'old-school finit dernier en low, medium et high (4, 6 et 5 sur 10) et ne remonte qu'en xhigh et max, quand l'effort compense. Le critère de fin fait gagner du temps, mais en max il donne des pages moins ambitieuses (6 sur 10).",
+ "vh2": "Le temps et le prix : c'est l'effort qui décide",
+ "vd2": "De low à max, la durée est multipliée par plus de 20 et le coût par 11 à 17. À effort égal, le prompt pèse moins, mais l'écart grandit avec l'effort : avec un critère de fin, le prompt moderne coûte 4 % de moins que l'old-school en low, 47 % de moins en xhigh et 34 % de moins en max.",
+ "vh3": "Le risque : payer pour rien",
+ "vd3": "5 sessions old-school sur 16 ont été stoppées par les garde-fous d'Opus 5.5, motif « reasoning_extraction » : la balise &lt;brainstorm&gt; demande d'écrire le raisonnement. Deux n'ont rien produit, dont une après 11 minutes et 2,55 $ de travail. Aucun arrêt sur les 30 sessions modernes.",
+ "quote": "Écrivez la tâche et les faits, sans majuscules ni rituels. Puis choisissez <span class=\"new\">l'effort</span> : c'est lui qui règle le temps et le prix.",
+ "method1": [
+  "<b>Même modèle, même outil.</b> Claude Opus 5.5 dans l'app desktop Claude Code 2.1.334, mode de permission auto, un dossier vide par session.",
+  "<b>Série 1 (6 sessions)</b> : lancée à la main, une session par case de medium à xhigh. <b>Série 2 (40 sessions)</b> : lancée automatiquement depuis une session parente, dans des dossiers au nom neutre (runs/r01…), pour viser 3 pages par case de low à max.",
+  "En série 2, le prompt arrive précédé d'une courte phrase de contexte identique pour les trois prompts (« dossier vide, pas d'autre contexte »).",
+  "<b>Durée active</b> : du message envoyé à la dernière réponse, sans les pauses où la session attendait une validation humaine.",
+  "<b>Coût</b> : tarif API d'Opus 5.5 (4 $ / M en entrée, 20 $ / M en sortie, 8 $ / M en écriture de cache, 0,20 $ / M en lecture). Le prompt système déjà en cache est compté comme écrit par chaque session, pour comparer à armes égales.",
+  "Les chiffres affichés sont des <b>médianes</b> : avec 3 sessions par case, un écart de moins de 10 % ne veut rien dire."
+ ],
+ "method2": [
+  "<b>Refus</b> : 5 sessions old-school sur 16 stoppées par les garde-fous (stop_reason « refusal », catégorie reasoning_extraction). 3 ont repris, 2 n'ont rien produit. En medium, r24 remplace r03 ; en xhigh, la case old-school garde 2 pages sur 3 essais.",
+  "<b>Sessions écartées</b> : 17 sessions xhigh et max (r25–r41) ont été lancées puis écartées, parce que la mémoire partagée des agents leur montrait nos premiers résultats. La mémoire a été nettoyée, puis les 16 sessions ont été relancées ensemble (r43–r58). Pendant ces relances, quelques sessions ont partagé des astuces d'outillage (captures, serveur local), rien sur les prompts ni les résultats.",
+  "<b>Contrôles automatiques</b> : navigateur Chrome sans interface, 25 caractéristiques cherchées dans le texte, clic sur les 3 modes, débordement à 375 px, erreurs JavaScript. Le sélecteur d'une page (r51, boutons radio) a été vérifié à la main.",
+  "<b>Note à l'aveugle</b> : captures (premier écran, page entière, mobile) renommées avec un code aléatoire, notées de 1 à 10 par deux relecteurs IA indépendants (Claude), sans accès au prompt ni au nom du dossier. Un premier panel compare les pages d'un même effort ; un second compare une page par case, tous efforts confondus.",
+  "<b>Série 1, xhigh</b> : les deux sessions ont attendu une validation humaine (retirée du chrono), et la session moderne a perdu du temps sur un serveur d'aperçu en panne.",
+  "Tout est rejouable : journaux de sessions, scripts, captures et notes dans le dossier bench/."
+ ],
+ "planned": [],
+ "qCrossFoot": "Un second panel de deux relecteurs note ensemble, à l'aveugle, une page par case : celle de note médiane (en xhigh, la case old-school n'a que 2 pages : c'est la moins bien notée des deux). Sous chaque note, la durée et le coût de cette session. L'old-school est dernier de low à xhigh ; il ne dépasse la page moderne faite en low (1 min 52, 1,17 $) qu'en effort max (49 min, 19,30 $)."
+}

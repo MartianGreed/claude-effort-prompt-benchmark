@@ -1,0 +1,257 @@
+{
+ "r01": {
+  "prompt": "new",
+  "effort": "low"
+ },
+ "r02": {
+  "prompt": "new",
+  "effort": "high"
+ },
+ "r03": {
+  "prompt": "old",
+  "effort": "medium",
+  "note": "refused by API safeguards (stop_reason refusal); no page"
+ },
+ "r04": {
+  "prompt": "new",
+  "effort": "medium"
+ },
+ "r05": {
+  "prompt": "new",
+  "effort": "low"
+ },
+ "r06": {
+  "prompt": "old",
+  "effort": "high"
+ },
+ "r07": {
+  "prompt": "old",
+  "effort": "low"
+ },
+ "r08": {
+  "prompt": "crit",
+  "effort": "low"
+ },
+ "r09": {
+  "prompt": "crit",
+  "effort": "medium"
+ },
+ "r10": {
+  "prompt": "crit",
+  "effort": "high"
+ },
+ "r11": {
+  "prompt": "new",
+  "effort": "high"
+ },
+ "r12": {
+  "prompt": "crit",
+  "effort": "low"
+ },
+ "r13": {
+  "prompt": "new",
+  "effort": "medium"
+ },
+ "r14": {
+  "prompt": "old",
+  "effort": "low"
+ },
+ "r15": {
+  "prompt": "crit",
+  "effort": "high"
+ },
+ "r16": {
+  "prompt": "old",
+  "effort": "medium"
+ },
+ "r17": {
+  "prompt": "new",
+  "effort": "low"
+ },
+ "r18": {
+  "prompt": "old",
+  "effort": "high"
+ },
+ "r19": {
+  "prompt": "crit",
+  "effort": "medium"
+ },
+ "r20": {
+  "prompt": "crit",
+  "effort": "medium"
+ },
+ "r21": {
+  "prompt": "crit",
+  "effort": "low"
+ },
+ "r22": {
+  "prompt": "old",
+  "effort": "low"
+ },
+ "r23": {
+  "prompt": "crit",
+  "effort": "high"
+ },
+ "r24": {
+  "prompt": "old",
+  "effort": "medium",
+  "note": "replaces r03"
+ },
+ "r25": {
+  "prompt": "crit",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r26": {
+  "prompt": "old",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r27": {
+  "prompt": "new",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r28": {
+  "prompt": "crit",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r29": {
+  "prompt": "old",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r30": {
+  "prompt": "new",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r31": {
+  "prompt": "crit",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r32": {
+  "prompt": "old",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r33": {
+  "prompt": "new",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r34": {
+  "prompt": "crit",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r35": {
+  "prompt": "old",
+  "effort": "max",
+  "note": "worked 14 min, then stopped by API safeguards (reasoning_extraction); session failed; no page",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r36": {
+  "prompt": "new",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r37": {
+  "prompt": "crit",
+  "effort": "xhigh",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r38": {
+  "prompt": "crit",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r39": {
+  "prompt": "old",
+  "effort": "max",
+  "note": "stopped by API safeguards 3 times (stop_reason refusal), session failed; no page",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r40": {
+  "prompt": "new",
+  "effort": "max",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r41": {
+  "prompt": "old",
+  "effort": "max",
+  "note": "replaces r39",
+  "excluded": "launched after benchmark findings were saved to shared agent memory; the memory hook showed them to the session (and run sessions shared testing tips the same way). Rerun as r43-r58."
+ },
+ "r42": {
+  "prompt": "old",
+  "effort": "max",
+  "excluded": "created as a replacement for r35 but never launched (benchmark paused for the memory leak)"
+ },
+ "r43": {
+  "prompt": "crit",
+  "effort": "xhigh"
+ },
+ "r44": {
+  "prompt": "old",
+  "effort": "xhigh"
+ },
+ "r45": {
+  "prompt": "new",
+  "effort": "xhigh"
+ },
+ "r46": {
+  "prompt": "crit",
+  "effort": "max"
+ },
+ "r47": {
+  "prompt": "old",
+  "effort": "max"
+ },
+ "r48": {
+  "prompt": "new",
+  "effort": "max"
+ },
+ "r49": {
+  "prompt": "crit",
+  "effort": "xhigh"
+ },
+ "r50": {
+  "prompt": "old",
+  "effort": "xhigh"
+ },
+ "r51": {
+  "prompt": "new",
+  "effort": "xhigh"
+ },
+ "r52": {
+  "prompt": "crit",
+  "effort": "max"
+ },
+ "r53": {
+  "prompt": "old",
+  "effort": "max"
+ },
+ "r54": {
+  "prompt": "new",
+  "effort": "max"
+ },
+ "r55": {
+  "prompt": "crit",
+  "effort": "xhigh"
+ },
+ "r56": {
+  "prompt": "crit",
+  "effort": "max"
+ },
+ "r57": {
+  "prompt": "old",
+  "effort": "max"
+ },
+ "r58": {
+  "prompt": "new",
+  "effort": "max"
+ }
+}

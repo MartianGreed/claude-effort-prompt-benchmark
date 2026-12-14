@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="fr" data-mode="lightspeed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logitech G PRO X 2 LIGHTSPEED, casque gaming sans fil</title>
+<meta name="description" content="Casque gaming sans fil Logitech G PRO X 2 LIGHTSPEED. Transducteurs en graphène 50 mm, DTS Headphone:X 2.0 sur PC, jusqu'à 50 h d'autonomie, connexion LIGHTSPEED, Bluetooth ou Jack 3,5 mm.">
+<meta name="theme-color" content="#0c0e11">
+<style>
+  @property --accent {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #2ec7ff;
+  }
+
+  :root {
+    --carbon: #0c0e11;
+    --anthracite: #16191e;
+    --line: #272c33;
+    --line-strong: #3a4048;
+    --steel: #8b939d;
+    --text-2: #b8bec6;
+    --alu: #e4e7eb;
+    --accent: #2ec7ff;
+    --pad: clamp(16px, 4vw, 48px);
+    --display: "DIN Condensed", "Bahnschrift Condensed", "Bahnschrift", "Roboto Condensed", "Arial Narrow", sans-serif-condensed, sans-serif;
+    --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color-scheme: dark;
+    transition: --accent .45s ease;
+  }
+  :root[data-mode="bluetooth"] { --accent: #9a8cff; }
+  :root[data-mode="filaire"] { --accent: #ff9f45; }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    margin: 0;
+    background: var(--carbon);
+    color: var(--alu);
+    font: 400 1rem/1.6 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .01em;
+  }
+  p { margin: 0; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .wrap { width: min(1280px, 100% - 2 * var(--pad)); margin-inline: auto; }
+
+  .skip {
+    position: absolute;
+    left: 12px;
+    top: -80px;
+    z-index: 30;
+    padding: 10px 14px;
+    background: var(--alu);
+    color: var(--carbon);
+    font-weight: 600;
+  }
+  .skip:focus { top: 12px; }
+
+  /* Barre d'achat */
+  .bar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgb(12 14 17 / .84);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 56px;
+  }
+  .bar-name {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: .02em;
+    color: var(--alu);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .bar-brand { color: var(--steel); }
+  .bar-buy { display: flex; align-items: center; gap: 20px; }
+  .bar-price {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.3rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .bar-link {
+    font-size: .9rem;
+    color: var(--text-2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line-strong);
+  }
+  .bar-link:hover { color: var(--alu); border-color: var(--accent); }
+  @media (max-width: 560px) {
+    .bar-link, .bar-brand { display: none; }
+  }
+
+  /* Hero */
+  .hero {
+    padding-block: clamp(28px, 6vw, 80px) clamp(40px, 6vw, 88px);
+    background:
+      radial-gradient(ellipse 48% 62% at 72% 50%, color-mix(in oklab, var(--accent) 20%, transparent), transparent 72%),
+      repeating-linear-gradient(90deg, rgb(255 255 255 / .014) 0 1px, transparent 1px 4px),
+      var(--carbon);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: clamp(24px, 4vw, 56px);
+    align-items: center;
+  }
+  .hero-copy { container-type: inline-size; }
+  .kicker { color: var(--steel); font-size: .95rem; }
+  .hero h1 {
+    margin: 14px 0 24px;
+    font-size: clamp(3rem, 19cqi, 6.75rem);
+    line-height: .88;
+    overflow-wrap: break-word;
+  }
+  .hero h1 span { display: block; }
+  .hero h1 .brand {
+    font-size: .3em;
+    color: var(--steel);
+    letter-spacing: .03em;
+    margin-bottom: .3em;
+  }
+  .pitch {
+    max-width: 38ch;
+    font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+    color: var(--text-2);
+  }
+  .price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 14px;
+    margin-top: 28px;
+  }
+  .price strong {
+    font-family: var(--display);
+    font-size: clamp(2.4rem, 4vw, 3.2rem);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .price span { color: var(--steel); font-size: .95rem; }
+  .ref { margin-top: 6px; color: var(--steel); font-size: .875rem; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+  .btn {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 22px;
+    font-weight: 600;
+    font-size: .975rem;
+    color: var(--alu);
+    text-decoration: none;
+  }
+  .btn::before, .btn::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  }
+  .btn::before { inset: 0; }
+  .btn-primary { color: var(--carbon); }
+  .btn-primary::before { background: var(--accent); }
+  .btn-primary:hover::before { background: color-mix(in oklab, var(--accent) 82%, white); }
+  .btn-ghost::before { background: var(--line-strong); }
+  .btn-ghost::after { inset: 1px; background: var(--carbon); }
+  .btn-ghost:hover::before { background: var(--accent); }
+
+  /* Visuel et légendes techniques */
+  .visual { position: relative; }
+  .figure { position: relative; aspect-ratio: 1000 / 760; }
+  .figure svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .leaders path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+  .leaders .dot { fill: var(--accent); }
+  .leaders .halo { fill: none; stroke: var(--accent); stroke-opacity: .35; stroke-width: 1.5; }
+
+  .callouts {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    pointer-events: none;
+  }
+  .callout {
+    --vs: clamp(1.5rem, 2.4vw, 2.25rem);
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--w);
+    margin-top: calc(var(--vs) / -2);
+  }
+  .callout.is-left { text-align: right; }
+  .callout b {
+    display: block;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: var(--vs);
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .callout b small { font-size: .5em; color: var(--steel); letter-spacing: .02em; }
+  .callout span {
+    display: block;
+    margin-top: 6px;
+    font-size: .8125rem;
+    line-height: 1.35;
+    color: var(--text-2);
+  }
+
+  @media (max-width: 1079px) {
+    .hero {
+      background:
+        radial-gradient(ellipse 80% 38% at 50% 70%, color-mix(in oklab, var(--accent) 20%, transparent), transparent 72%),
+        repeating-linear-gradient(90deg, rgb(255 255 255 / .014) 0 1px, transparent 1px 4px),
+        var(--carbon);
+    }
+    .hero-grid { grid-template-columns: minmax(0, 1fr); }
+    .visual { width: 100%; max-width: 560px; margin-inline: auto; }
+    .figure { aspect-ratio: 620 / 760; overflow: hidden; }
+    .figure svg { width: 161.29%; left: -30.645%; }
+    .leaders { display: none; }
+    .callouts {
+      position: static;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px 16px;
+      margin-top: 8px;
+      pointer-events: auto;
+    }
+    .callout, .callout.is-left {
+      position: static;
+      width: auto;
+      margin-top: 0;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      text-align: left;
+    }
+    .callout b { white-space: normal; }
+  }
+
+  /* Sections */
+  .section {
+    padding-block: clamp(56px, 8vw, 112px);
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 56px;
+  }
+  .section h2 { font-size: clamp(2.1rem, 4.2vw, 3.4rem); }
+  .lead { margin-top: 14px; max-width: 40ch; color: var(--text-2); }
+
+  /* Sélecteur de connexion */
+  .modes-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: clamp(28px, 5vw, 72px);
+    align-items: start;
+  }
+  .tabs { display: grid; gap: 10px; margin-top: 28px; }
+  .tab {
+    position: relative;
+    display: grid;
+    gap: 4px;
+    width: 100%;
+    padding: 16px 18px 16px 22px;
+    text-align: left;
+    font: inherit;
+    color: var(--alu);
+    background: var(--anthracite);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color .2s, background-color .2s;
+  }
+  .tab::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    border-radius: 0 2px 2px 0;
+    background: var(--c);
+    opacity: .4;
+  }
+  .tab:hover { border-color: var(--line-strong); }
+  .tab[aria-selected="true"] {
+    border-color: var(--c);
+    background: color-mix(in oklab, var(--c) 9%, var(--anthracite));
+  }
+  .tab[aria-selected="true"]::before { opacity: 1; }
+  .tab-name {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+  .tab-sub { font-size: .875rem; color: var(--steel); }
+
+  .stage {
+    padding: clamp(10px, 2.5vw, 28px);
+    background-color: var(--anthracite);
+    background-image:
+      linear-gradient(rgb(255 255 255 / .035) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / .035) 1px, transparent 1px);
+    background-size: 24px 24px;
+    background-position: -1px -1px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  .stage-art { display: block; width: 100%; height: auto; }
+  .stage-art .device { fill: #14171b; stroke: var(--line-strong); stroke-width: 2; }
+  .stage-art .detail { fill: none; stroke: var(--line-strong); stroke-width: 2; stroke-linecap: round; }
+  .stage-art .receiver { fill: #2a2e35; stroke: var(--accent); stroke-width: 2; }
+  .stage-art .flow {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-dasharray: 8 10;
+    animation: flow 1.1s linear infinite;
+  }
+  .stage-art .flow.dots { stroke-width: 6; stroke-dasharray: 0 16; animation-name: flow-dots; }
+  .stage-art .arc {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 3;
+    stroke-linecap: round;
+    opacity: 0;
+    animation: ping 1.8s ease-out infinite;
+  }
+  .stage-art .arc:nth-child(2) { animation-delay: .25s; }
+  .stage-art .arc:nth-child(3) { animation-delay: .5s; }
+  .stage-art .bt { fill: none; stroke: var(--accent); stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+  .stage-art .cable { fill: none; stroke: #2a2e35; stroke-width: 8; stroke-linecap: round; }
+  .stage-art .cable-core { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
+  .stage-art .port { fill: var(--carbon); stroke: var(--accent); stroke-width: 2; }
+
+  .link { display: none; }
+  :root[data-mode="lightspeed"] .link-lightspeed,
+  :root[data-mode="bluetooth"] .link-bluetooth,
+  :root[data-mode="filaire"] .link-filaire {
+    display: inline;
+    animation: show .35s ease both;
+  }
+  @keyframes show { from { opacity: 0; } }
+  @keyframes flow { to { stroke-dashoffset: 18; } }
+  @keyframes flow-dots { to { stroke-dashoffset: 16; } }
+  @keyframes ping {
+    0% { opacity: 0; }
+    30% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  .panel { margin-top: 24px; }
+  .panel h3 { font-size: clamp(1.9rem, 3vw, 2.5rem); color: var(--accent); }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0 16px;
+    padding: 0;
+    list-style: none;
+  }
+  .pills li {
+    padding: 4px 10px;
+    font-size: .875rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 3px;
+  }
+  .panel p { max-width: 58ch; color: var(--text-2); }
+  .panel .use { margin-top: 10px; color: var(--alu); font-weight: 600; }
+
+  .compat {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin-top: clamp(36px, 5vw, 56px);
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .compat p { color: var(--steel); }
+  .compat ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .compat li {
+    padding: 6px 14px 4px;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.3rem;
+    line-height: 1.1;
+    border: 1px solid var(--line-strong);
+    border-radius: 3px;
+  }
+
+  @media (max-width: 899px) {
+    .modes-grid { grid-template-columns: minmax(0, 1fr); }
+    .tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .tab { padding: 12px 10px 12px 14px; }
+    .tab-name { font-size: 1.2rem; }
+    .tab-sub { font-size: .75rem; line-height: 1.3; }
+  }
+
+  /* Arguments détaillés */
+  .args-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(40px, 6vw, 96px);
+  }
+  .args-col h2 { margin-bottom: 20px; }
+  .arg { display: grid; gap: 8px; padding-block: 22px; border-top: 1px solid var(--line); }
+  .arg h3 { font-size: clamp(1.7rem, 2.6vw, 2.2rem); }
+  .arg p { max-width: 52ch; color: var(--text-2); }
+  @media (max-width: 799px) {
+    .args-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  /* Fiche technique */
+  .specs-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: clamp(24px, 5vw, 72px);
+  }
+  .specs dl { margin: 0; border-bottom: 1px solid var(--line); }
+  .spec {
+    display: grid;
+    grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+    gap: 4px 24px;
+    padding-block: 14px;
+    border-top: 1px solid var(--line);
+  }
+  .spec dt { color: var(--steel); }
+  .spec dd { margin: 0; font-variant-numeric: tabular-nums; }
+  @media (max-width: 899px) {
+    .specs-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 599px) {
+    .spec { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  .foot {
+    padding-block: 28px 40px;
+    border-top: 1px solid var(--line);
+    color: var(--steel);
+    font-size: .875rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root { transition: none; }
+    .stage-art .flow, .stage-art .arc, .link { animation: none !important; }
+    .stage-art .arc { opacity: .7; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a class="bar-name" href="#contenu"><span class="bar-brand">Logitech G </span>PRO X 2 LIGHTSPEED</a>
+    <div class="bar-buy">
+      <span class="bar-price">229,99&nbsp;€</span>
+      <a class="bar-link" href="#fiche">Fiche technique</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="hero" aria-labelledby="titre">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Casque gaming sans fil</p>
+        <h1 id="titre"><span class="brand">Logitech G</span> <span>PRO X 2</span> <span>LIGHTSPEED</span></h1>
+        <p class="pitch">Transducteurs en graphène de 50&nbsp;mm, audio spatial DTS Headphone:X&nbsp;2.0 sur PC, micro Blue VO!CE. Le même casque passe du PC à la console, puis au téléphone.</p>
+        <p class="price"><strong>229,99&nbsp;€</strong> <span>Prix indicatif</span></p>
+        <p class="ref">Réf. 981-001263</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#connexion">Choisir une connexion</a>
+          <a class="btn btn-ghost" href="#fiche">Voir la fiche technique</a>
+        </div>
+      </div>
+
+      <div class="visual">
+        <div class="figure">
+          <svg viewBox="0 0 1000 760" role="img" aria-labelledby="art-titre">
+            <title id="art-titre">Illustration du casque PRO X 2 LIGHTSPEED avec son micro détachable</title>
+            <defs>
+              <linearGradient id="g-steel" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#4f565f"/>
+                <stop offset=".18" stop-color="#c9ced4"/>
+                <stop offset=".38" stop-color="#6f7780"/>
+                <stop offset=".5" stop-color="#f1f3f5"/>
+                <stop offset=".62" stop-color="#6f7780"/>
+                <stop offset=".82" stop-color="#c9ced4"/>
+                <stop offset="1" stop-color="#4f565f"/>
+              </linearGradient>
+              <linearGradient id="g-alu" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#5d646d"/>
+                <stop offset=".45" stop-color="#dadee3"/>
+                <stop offset="1" stop-color="#6d747d"/>
+              </linearGradient>
+              <linearGradient id="g-alu-v" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d2d7dd"/>
+                <stop offset=".5" stop-color="#8a929b"/>
+                <stop offset="1" stop-color="#5f666f"/>
+              </linearGradient>
+              <linearGradient id="g-strap" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#343940"/>
+                <stop offset="1" stop-color="#16181c"/>
+              </linearGradient>
+              <linearGradient id="g-shell" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#40464f"/>
+                <stop offset=".32" stop-color="#2b2f36"/>
+                <stop offset="1" stop-color="#121418"/>
+              </linearGradient>
+              <linearGradient id="g-cushion" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#121418"/>
+                <stop offset=".55" stop-color="#262a30"/>
+                <stop offset="1" stop-color="#16181c"/>
+              </linearGradient>
+              <radialGradient id="g-floor" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#000" stop-opacity=".75"/>
+                <stop offset="1" stop-color="#000" stop-opacity="0"/>
+              </radialGradient>
+
+              <g id="cup">
+                <rect x="298" y="404" width="56" height="216" rx="28" fill="url(#g-cushion)"/>
+                <path d="M343 436 C351 480 351 545 343 588" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/>
+                <rect x="230" y="394" width="76" height="236" rx="38" fill="url(#g-shell)"/>
+                <path d="M248 446 V578" stroke="#fff" stroke-opacity=".12" stroke-width="3" stroke-linecap="round"/>
+                <rect x="222" y="414" width="14" height="196" rx="7" fill="url(#g-alu-v)"/>
+                <path d="M238 428 C238 396 251 380 268 380 C285 380 298 396 298 428" fill="none" stroke="url(#g-alu-v)" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="238" cy="430" r="5" fill="#9aa2ac"/>
+                <circle cx="298" cy="430" r="5" fill="#9aa2ac"/>
+                <rect x="260" y="292" width="16" height="78" rx="5" fill="url(#g-alu)"/>
+                <path d="M263 306 H273 M263 316 H273 M263 326 H273" stroke="#3b4148" stroke-width="2"/>
+                <circle cx="268" cy="376" r="14" fill="#1b1e23" stroke="url(#g-alu)" stroke-width="4"/>
+                <circle cx="268" cy="376" r="4" fill="#9aa2ac"/>
+              </g>
+            </defs>
+
+            <g id="headset-art">
+              <ellipse cx="500" cy="702" rx="290" ry="16" fill="url(#g-floor)"/>
+              <path d="M276 304 C282 170 386 106 500 106 C614 106 718 170 724 304" fill="none" stroke="url(#g-strap)" stroke-width="30" stroke-linecap="round"/>
+              <path d="M276 304 C282 170 386 106 500 106 C614 106 718 170 724 304" fill="none" stroke="#5a616a" stroke-width="1.5" stroke-dasharray="5 7"/>
+              <path d="M268 334 C268 142 380 62 500 62 C620 62 732 142 732 334" fill="none" stroke="url(#g-steel)" stroke-width="11" stroke-linecap="round"/>
+              <use href="#cup"/>
+              <use href="#cup" transform="translate(1000 0) scale(-1 1)"/>
+              <g transform="translate(1000 0) scale(-1 1)">
+                <path d="M300 596 C304 646 352 674 424 674" fill="none" stroke="#1f2227" stroke-width="11" stroke-linecap="round"/>
+                <path d="M300 596 C304 646 352 674 424 674" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2" transform="translate(-2 -3)"/>
+                <rect x="418" y="656" width="58" height="36" rx="18" fill="#191b1f" stroke="#3c424a" stroke-width="2"/>
+                <path d="M434 667 V681 M444 665 V683 M454 665 V683 M464 667 V681" stroke="#4a5058" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="300" cy="594" r="8" fill="#24272c" stroke="#5f666f" stroke-width="2"/>
+              </g>
+            </g>
+
+            <g class="leaders" aria-hidden="true">
+              <path d="M229 440 H194"/>
+              <path d="M532 674 H194"/>
+              <path d="M771 520 H812"/>
+              <path d="M661 126 L700 88 H754"/>
+              <circle class="halo" cx="229" cy="440" r="10"/>
+              <circle class="dot" cx="229" cy="440" r="4.5"/>
+              <circle class="halo" cx="532" cy="674" r="10"/>
+              <circle class="dot" cx="532" cy="674" r="4.5"/>
+              <circle class="halo" cx="771" cy="520" r="10"/>
+              <circle class="dot" cx="771" cy="520" r="4.5"/>
+              <circle class="halo" cx="661" cy="126" r="10"/>
+              <circle class="dot" cx="661" cy="126" r="4.5"/>
+            </g>
+          </svg>
+        </div>
+
+        <ul class="callouts">
+          <li class="callout is-left" style="--x: 2%; --y: 57.9%; --w: 17%;">
+            <b>50&nbsp;mm</b>
+            <span>Transducteurs en graphène</span>
+          </li>
+          <li class="callout is-left" style="--x: 2%; --y: 88.7%; --w: 17%;">
+            <b>Blue VO!CE</b>
+            <span>Micro cardioïde détachable</span>
+          </li>
+          <li class="callout" style="--x: 81.6%; --y: 68.4%; --w: 18%;">
+            <b><small>jusqu'à</small> 50&nbsp;h</b>
+            <span>d'autonomie sans fil</span>
+          </li>
+          <li class="callout" style="--x: 75.8%; --y: 11.6%; --w: 22%;">
+            <b>345&nbsp;g</b>
+            <span>Structure aluminium et acier</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section modes" id="connexion" aria-labelledby="modes-titre">
+    <div class="wrap modes-grid">
+      <div>
+        <h2 id="modes-titre">Un casque, trois connexions</h2>
+        <p class="lead">Choisissez un mode pour voir comment le casque se branche.</p>
+        <div class="tabs" role="tablist" aria-label="Modes de connexion">
+          <button class="tab" type="button" role="tab" id="tab-lightspeed" aria-selected="true" aria-controls="panel-lightspeed" data-mode="lightspeed" style="--c: #2ec7ff;">
+            <span class="tab-name">LIGHTSPEED</span>
+            <span class="tab-sub">Sans fil 2,4&nbsp;GHz</span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-bluetooth" aria-selected="false" aria-controls="panel-bluetooth" data-mode="bluetooth" tabindex="-1" style="--c: #9a8cff;">
+            <span class="tab-name">Bluetooth</span>
+            <span class="tab-sub">Sans récepteur</span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-filaire" aria-selected="false" aria-controls="panel-filaire" data-mode="filaire" tabindex="-1" style="--c: #ff9f45;">
+            <span class="tab-name">Filaire</span>
+            <span class="tab-sub">Jack 3,5&nbsp;mm</span>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <div class="stage">
+          <svg class="stage-art" viewBox="0 0 720 260" aria-hidden="true" focusable="false">
+            <use href="#headset-art" transform="translate(-37 12) scale(.3)"/>
+
+            <g class="link link-lightspeed">
+              <path class="flow" d="M214 161 H486"/>
+              <g>
+                <path class="arc" d="M521.6 176.4 A24 24 0 0 1 521.6 145.6"/>
+                <path class="arc" d="M506.3 189.3 A44 44 0 0 1 506.3 132.7"/>
+                <path class="arc" d="M491 202.2 A64 64 0 0 1 491 119.8"/>
+              </g>
+              <rect class="device" x="560" y="46" width="112" height="178" rx="10"/>
+              <path class="detail" d="M580 72 H652 M580 84 H652 M580 96 H652"/>
+              <circle class="detail" cx="616" cy="196" r="7"/>
+              <rect class="receiver" x="538" y="153" width="24" height="16" rx="3"/>
+            </g>
+
+            <g class="link link-bluetooth">
+              <path class="flow dots" d="M214 140 H566"/>
+              <rect class="device" x="582" y="40" width="92" height="184" rx="16"/>
+              <rect class="detail" x="590" y="56" width="76" height="152" rx="8"/>
+              <path class="bt" d="M614 116 L642 144 L628 158 V102 L642 116 L614 144"/>
+            </g>
+
+            <g class="link link-filaire">
+              <path class="cable" d="M183 203 C190 252 300 252 400 222 S 490 172 524 172"/>
+              <path class="cable-core" d="M183 203 C190 252 300 252 400 222 S 490 172 524 172"/>
+              <rect x="520" y="160" width="46" height="24" rx="6" fill="#24272d" stroke="#3c424a" stroke-width="2"/>
+              <rect x="564" y="166" width="54" height="12" rx="6" fill="url(#g-alu)"/>
+              <path d="M584 166 V178 M600 166 V178" stroke="#14171b" stroke-width="3"/>
+              <rect class="device" x="612" y="120" width="80" height="104" rx="12"/>
+              <circle class="port" cx="612" cy="172" r="10"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-lightspeed" aria-labelledby="tab-lightspeed" tabindex="0">
+          <h3>LIGHTSPEED 2,4&nbsp;GHz</h3>
+          <ul class="pills">
+            <li>Sans fil</li>
+            <li>Portée jusqu'à 30&nbsp;m</li>
+          </ul>
+          <p>Branchez le récepteur LIGHTSPEED sur le PC ou la console. Le casque s'y connecte en 2,4&nbsp;GHz et garde la liaison jusqu'à 30&nbsp;m.</p>
+          <p class="use">Le mode à choisir pour jouer.</p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-bluetooth" aria-labelledby="tab-bluetooth" tabindex="0" hidden>
+          <h3>Bluetooth</h3>
+          <ul class="pills">
+            <li>Sans fil</li>
+            <li>Rien à brancher</li>
+          </ul>
+          <p>Appairez le casque à votre téléphone pour la musique, les appels ou le jeu mobile, sans récepteur.</p>
+          <p class="use">Le mode pour le mobile.</p>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-filaire" aria-labelledby="tab-filaire" tabindex="0" hidden>
+          <h3>Filaire, Jack 3,5&nbsp;mm</h3>
+          <ul class="pills">
+            <li>Câble</li>
+            <li>Sans appairage</li>
+          </ul>
+          <p>Reliez le casque par câble à n'importe quel appareil doté d'une prise jack 3,5&nbsp;mm.</p>
+          <p class="use">Le mode qui marche partout où il y a une prise casque.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap compat">
+      <p>Compatible avec</p>
+      <ul>
+        <li>PC</li>
+        <li>PS5</li>
+        <li>PS4</li>
+        <li>Switch</li>
+        <li>Mobile</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section args" aria-label="Arguments détaillés">
+    <div class="wrap args-grid">
+      <div class="args-col">
+        <h2>En jeu</h2>
+        <div class="arg">
+          <h3>Graphène, 50&nbsp;mm</h3>
+          <p>La membrane des transducteurs est en graphène, un matériau rigide et léger. Elle se déforme peu, et le son reste net quand vous montez le volume.</p>
+        </div>
+        <div class="arg">
+          <h3>DTS Headphone:X&nbsp;2.0</h3>
+          <p>Sur PC, le logiciel G HUB active l'audio spatial. Les pas et les tirs se placent autour de vous, pas seulement à gauche ou à droite.</p>
+        </div>
+        <div class="arg">
+          <h3>Blue VO!CE</h3>
+          <p>Le micro cardioïde capte surtout ce qui se trouve devant lui, c'est-à-dire votre voix. Il se détache quand vous n'en avez pas besoin.</p>
+        </div>
+      </div>
+      <div class="args-col">
+        <h2>Sur la durée</h2>
+        <div class="arg">
+          <h3>Jusqu'à 50&nbsp;h</h3>
+          <p>D'autonomie sans fil. De quoi enchaîner plusieurs soirées de jeu avant de recharger.</p>
+        </div>
+        <div class="arg">
+          <h3>345&nbsp;g, aluminium et acier</h3>
+          <p>La structure est en aluminium et en acier. Les charnières pivotantes orientent les écouteurs selon la forme de votre tête.</p>
+        </div>
+        <div class="arg">
+          <h3>Similicuir ou velours</h3>
+          <p>Les coussinets en mousse à mémoire de forme existent en similicuir et en velours, et les deux sont fournis. Le similicuir isole mieux du bruit, le velours chauffe moins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section specs" id="fiche" aria-labelledby="fiche-titre">
+    <div class="wrap specs-grid">
+      <h2 id="fiche-titre">Fiche technique</h2>
+      <dl>
+        <div class="spec"><dt>Modèle</dt><dd>Logitech G PRO X 2 LIGHTSPEED</dd></div>
+        <div class="spec"><dt>Référence</dt><dd>981-001263</dd></div>
+        <div class="spec"><dt>Prix indicatif</dt><dd>229,99&nbsp;€</dd></div>
+        <div class="spec"><dt>Transducteurs</dt><dd>Graphène, 50&nbsp;mm</dd></div>
+        <div class="spec"><dt>Audio spatial</dt><dd>DTS Headphone:X&nbsp;2.0 (PC via G HUB)</dd></div>
+        <div class="spec"><dt>Autonomie</dt><dd>Jusqu'à 50&nbsp;h sans fil</dd></div>
+        <div class="spec"><dt>Connexions</dt><dd>LIGHTSPEED 2,4&nbsp;GHz (jusqu'à 30&nbsp;m), Bluetooth, filaire Jack 3,5&nbsp;mm</dd></div>
+        <div class="spec"><dt>Micro</dt><dd>Blue VO!CE, cardioïde, détachable</dd></div>
+        <div class="spec"><dt>Poids</dt><dd>345&nbsp;g</dd></div>
+        <div class="spec"><dt>Structure</dt><dd>Aluminium et acier, charnières pivotantes</dd></div>
+        <div class="spec"><dt>Coussinets</dt><dd>Mousse à mémoire de forme, revêtements similicuir et velours inclus</dd></div>
+        <div class="spec"><dt>Compatibilité</dt><dd>PC, PS5, PS4, Switch, mobile</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Visuel illustratif. Le prix est indicatif et peut varier selon le revendeur.</p>
+  </div>
+</footer>
+
+<script>
+  (() => {
+    const root = document.documentElement;
+    const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const moves = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+
+    const select = (tab, moveFocus) => {
+      for (const t of tabs) {
+        const active = t === tab;
+        t.setAttribute("aria-selected", String(active));
+        t.tabIndex = active ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !active;
+      }
+      root.dataset.mode = tab.dataset.mode;
+      if (moveFocus) tab.focus();
+    };
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => select(tab, false));
+      tab.addEventListener("keydown", (event) => {
+        let next;
+        if (event.key in moves) next = tabs[(i + moves[event.key] + tabs.length) % tabs.length];
+        else if (event.key === "Home") next = tabs[0];
+        else if (event.key === "End") next = tabs[tabs.length - 1];
+        if (!next) return;
+        event.preventDefault();
+        select(next, true);
+      });
+    });
+  })();
+</script>
+</body>
+</html>

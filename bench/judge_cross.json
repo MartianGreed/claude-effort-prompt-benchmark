@@ -1,0 +1,122 @@
+{
+ "r12": {
+  "effort": "low",
+  "style": "crit",
+  "code": "HTT",
+  "A": 5,
+  "B": 5,
+  "mean": 5.0
+ },
+ "r01": {
+  "effort": "low",
+  "style": "new",
+  "code": "QUD",
+  "A": 6,
+  "B": 8,
+  "mean": 7.0
+ },
+ "r07": {
+  "effort": "low",
+  "style": "old",
+  "code": "DKQ",
+  "A": 3,
+  "B": 4,
+  "mean": 3.5
+ },
+ "r19": {
+  "effort": "medium",
+  "style": "crit",
+  "code": "YYP",
+  "A": 7,
+  "B": 8,
+  "mean": 7.5
+ },
+ "properwaytopromptdemo2": {
+  "effort": "medium",
+  "style": "new",
+  "code": "SRX",
+  "A": 7,
+  "B": 7,
+  "mean": 7.0
+ },
+ "r24": {
+  "effort": "medium",
+  "style": "old",
+  "code": "RNZ",
+  "A": 5,
+  "B": 5,
+  "mean": 5.0
+ },
+ "r15": {
+  "effort": "high",
+  "style": "crit",
+  "code": "TCD",
+  "A": 6,
+  "B": 7,
+  "mean": 6.5
+ },
+ "properwaytopromptdemo": {
+  "effort": "high",
+  "style": "new",
+  "code": "OHA",
+  "A": 7,
+  "B": 7,
+  "mean": 7.0
+ },
+ "oldschool-prompt-demo": {
+  "effort": "high",
+  "style": "old",
+  "code": "YYS",
+  "A": 6,
+  "B": 6,
+  "mean": 6.0
+ },
+ "r55": {
+  "effort": "xhigh",
+  "style": "crit",
+  "code": "VKG",
+  "A": 8,
+  "B": 7,
+  "mean": 7.5
+ },
+ "properwaytopromptdemo3": {
+  "effort": "xhigh",
+  "style": "new",
+  "code": "AVP",
+  "A": 7,
+  "B": 6,
+  "mean": 6.5
+ },
+ "oldschool-prompt-demo3": {
+  "effort": "xhigh",
+  "style": "old",
+  "code": "JDO",
+  "A": 6,
+  "B": 6,
+  "mean": 6.0
+ },
+ "r52": {
+  "effort": "max",
+  "style": "crit",
+  "code": "XQU",
+  "A": 6,
+  "B": 7,
+  "mean": 6.5
+ },
+ "r58": {
+  "effort": "max",
+  "style": "new",
+  "code": "LZM",
+  "A": 9,
+  "B": 9,
+  "mean": 9.0
+ },
+ "r57": {
+  "effort": "max",
+  "style": "old",
+  "code": "MIL",
+  "A": 8,
+  "B": 8,
+  "mean": 8.0
+ }
+}

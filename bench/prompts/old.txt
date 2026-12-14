@@ -1,0 +1,39 @@
+IMPORTANT : lis attentivement TOUTES les instructions ci-dessous avant de commencer. Tu DOIS respecter CHAQUE règle à la lettre. NE SAUTE AUCUNE ÉTAPE.
+
+Tu es un développeur front-end senior, designer UI/UX primé Awwwards et expert en conversion e-commerce avec 15 ans d'expérience dans les marques hardware gaming haut de gamme. Prends une grande inspiration et réfléchis méthodiquement.
+
+OBJECTIF :
+Créer une page produit complète en un seul fichier HTML (avec CSS et JavaScript intégrés) pour le casque Logitech G PRO X 2 LIGHTSPEED (référence 981-001263).
+
+DONNÉES PRODUIT (OBLIGATOIRE : n'invente aucune caractéristique) :
+- Produit : Logitech G PRO X 2 LIGHTSPEED (sans fil, conçu pour l'e-sport)
+- Prix indicatif : 229,99 €
+- Transducteurs : graphène 50 mm (faible distorsion, précision des sons en jeu)
+- Autonomie : jusqu'à 50 heures en sans fil
+- Connectivité triple mode : LIGHTSPEED 2,4 GHz (portée jusqu'à 30 m), Bluetooth, filaire Jack 3,5 mm
+- Micro : détachable cardioïde avec technologie Blue VO!CE
+- Audio spatial : DTS Headphone:X 2.0 (PC via G HUB)
+- Confort : 345 g, arceau aluminium et acier, charnières pivotantes, coussinets mousse à mémoire de forme (similicuir + paire de rechange en velours)
+- Compatibilité : PC, PS5, PS4, Nintendo Switch, mobile
+
+CRITICAL : PROCESSUS STRICT À SUIVRE DANS L'ORDRE :
+Avant d'écrire la moindre ligne de code, ouvre une balise <brainstorm> et suis OBLIGATOIREMENT ces 8 étapes une par une :
+Étape 1 : Analyse la cible (joueurs e-sport et PC exigeants) et liste 5 arguments d'achat.
+Étape 2 : Définis une palette de couleurs sombre avec un accent bleu cyan Logitech G et vérifie les ratios de contraste.
+Étape 3 : Définis la hiérarchie typographique complète (titres, sous-titres, corps, badges).
+Étape 4 : Planifie l'architecture exacte en 6 sections : barre de navigation sticky, hero avec CTA et visuel stylisé du casque en SVG, grille des 4 technologies clés (Graphène 50 mm, 50h, Triple mode, Blue VO!CE), tableau complet des caractéristiques techniques, sélecteur interactif de mode de connexion (LIGHTSPEED / Bluetooth / Jack 3,5 mm), et pied de page avec bouton d'achat.
+Étape 5 : Vérifie que le layout est 100 % responsive sur mobile, tablette et desktop.
+Étape 6 : Rédige le code HTML sémantique complet, sans aucun placeholder et sans jamais être paresseux.
+Étape 7 : Ajoute des micro-interactions CSS et JS fluides au scroll et sur les onglets de connectivité.
+Étape 8 : Relis toute ta production.
+
+CRITICAL — RITUEL DE VÉRIFICATION OBLIGATOIRE :
+Ne rends JAMAIS ta réponse sans avoir revérifié ton travail. Après avoir écrit le code, ouvre une balise <verification> et :
+1. Relis chaque ligne HTML, CSS et JS pour t'assurer qu'il n'y a aucune erreur de syntaxe.
+2. Revérifie que TOUTES les caractéristiques produit listées plus haut sont bien présentes et exactes.
+3. Revérifie que chaque bouton et onglet fonctionne correctement.
+4. Revérifie le contraste et la lisibilité sur mobile.
+5. Assure-toi que tu n'as laissé aucun commentaire incomplet ou code tronqué.
+6. Si tu trouves le moindre défaut, corrige-le et revérifie une seconde fois avant de donner le code final.
+
+IMPORTANT : sois extrêmement prudent, précis, complet et structuré. Fournis ensuite le code final propre et vérifié.

@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRO X 2 LIGHTSPEED – Casque gaming sans fil e-sport | 229,99 €</title>
+<meta name="description" content="Casque gaming sans fil PRO X 2 LIGHTSPEED (981-001263) : transducteurs graphène 50 mm, jusqu'à 50 h d'autonomie, triple connectivité LIGHTSPEED / Bluetooth / Jack 3,5 mm, micro Blue VO!CE. 229,99 €.">
+<style>
+  :root {
+    --bg: #0a0c0f;
+    --bg-2: #11151a;
+    --surface: #161b22;
+    --surface-2: #1d242d;
+    --line: #2a333e;
+    --text: #eef2f6;      /* 17,4:1 sur --bg */
+    --muted: #a3adba;     /* 8,6:1 sur --bg */
+    --accent: #00b8fc;    /* 8,9:1 sur --bg */
+    --accent-strong: #33c8ff;
+    --accent-ink: #00121b; /* texte sur bouton cyan : 9,6:1 */
+    --accent-glow: rgba(0, 184, 252, .35);
+    --radius: 14px;
+    --radius-lg: 22px;
+    --ease: cubic-bezier(.2, .8, .2, 1);
+    --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-display: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --nav-h: 64px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  button { font: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  .container { width: min(1200px, 100% - 2.5rem); margin-inline: auto; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 100; background: var(--accent); color: var(--accent-ink); padding: .6rem 1rem; border-radius: 8px; font-weight: 700; text-decoration: none; }
+  .skip-link:focus { top: 1rem; }
+
+  /* ---------- Typographie ---------- */
+  .h1 { font-family: var(--font-display); font-size: clamp(2.4rem, 6vw + .5rem, 5rem); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; margin: 0; }
+  .h2 { font-family: var(--font-display); font-size: clamp(1.8rem, 3vw + .6rem, 3rem); font-weight: 800; line-height: 1.1; letter-spacing: -.025em; margin: 0; }
+  .h3 { font-family: var(--font-display); font-size: clamp(1.15rem, .6vw + 1rem, 1.4rem); font-weight: 700; line-height: 1.25; letter-spacing: -.01em; margin: 0; }
+  .lead { font-size: clamp(1.05rem, .5vw + .95rem, 1.25rem); color: var(--muted); line-height: 1.6; margin: 0; max-width: 60ch; }
+  .eyebrow { display: inline-flex; align-items: center; gap: .5rem; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1rem; }
+  .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--accent); border-radius: 2px; }
+  .badge { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; font-size: .78rem; font-weight: 600; letter-spacing: .02em; color: var(--text); background: rgba(255,255,255,.03); }
+  .badge--accent { border-color: rgba(0,184,252,.45); color: var(--accent); background: rgba(0,184,252,.08); }
+  .accent { color: var(--accent); }
+
+  /* ---------- Boutons ---------- */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 48px; padding: .8rem 1.5rem; border-radius: 999px; border: 1px solid transparent; font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer; transition: transform .25s var(--ease), box-shadow .25s var(--ease), background-color .25s var(--ease), border-color .25s var(--ease); }
+  .btn--primary { background: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 28px -8px var(--accent-glow); }
+  .btn--primary:hover { background: var(--accent-strong); transform: translateY(-2px); box-shadow: 0 14px 36px -8px var(--accent-glow); }
+  .btn--primary:active { transform: translateY(0); }
+  .btn--ghost { background: transparent; color: var(--text); border-color: var(--line); }
+  .btn--ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .btn--sm { min-height: 40px; padding: .5rem 1.1rem; font-size: .9rem; }
+  .btn svg { width: 18px; height: 18px; }
+
+  /* ---------- 1. Navigation sticky ---------- */
+  .nav { position: sticky; top: 0; z-index: 50; height: var(--nav-h); background: rgba(10,12,15,.72); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid transparent; transition: border-color .3s var(--ease), background-color .3s var(--ease); }
+  .nav.is-scrolled { border-bottom-color: var(--line); background: rgba(10,12,15,.9); }
+  .nav__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--font-display); font-weight: 800; letter-spacing: -.01em; font-size: 1.05rem; white-space: nowrap; }
+  .brand__mark { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), #0072c6); color: var(--accent-ink); font-size: .9rem; font-weight: 900; }
+  .nav__links { display: flex; gap: .25rem; list-style: none; margin: 0; padding: 0; }
+  .nav__links a { display: block; padding: .5rem .85rem; border-radius: 999px; text-decoration: none; font-size: .92rem; font-weight: 600; color: var(--muted); transition: color .2s, background-color .2s; }
+  .nav__links a:hover, .nav__links a.is-active { color: var(--text); background: var(--surface); }
+  .nav__cta { display: flex; align-items: center; gap: .9rem; }
+  .nav__price { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .nav__toggle { display: none; width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: var(--text); cursor: pointer; align-items: center; justify-content: center; }
+  .nav__toggle span, .nav__toggle span::before, .nav__toggle span::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; transition: transform .3s var(--ease), background-color .3s; }
+  .nav__toggle span::before, .nav__toggle span::after { content: ""; position: absolute; left: 0; }
+  .nav__toggle span::before { top: -6px; }
+  .nav__toggle span::after { top: 6px; }
+  .nav__toggle[aria-expanded="true"] span { background: transparent; }
+  .nav__toggle[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+  .nav__toggle[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+  .cart-count { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--accent-ink); color: var(--accent); font-size: .75rem; font-weight: 800; }
+  .cart-count[hidden] { display: none; }
+
+  /* ---------- 2. Hero ---------- */
+  .hero { position: relative; padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3rem, 6vw, 5rem); overflow: hidden; isolation: isolate; }
+  .hero::before { content: ""; position: absolute; inset: -20% -10% auto auto; width: 70vw; height: 70vw; max-width: 900px; max-height: 900px; background: radial-gradient(closest-side, rgba(0,184,252,.22), transparent 70%); z-index: -1; pointer-events: none; }
+  .hero::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 64px 64px; opacity: .18; mask-image: radial-gradient(ellipse at 70% 40%, #000 10%, transparent 65%); -webkit-mask-image: radial-gradient(ellipse at 70% 40%, #000 10%, transparent 65%); z-index: -2; pointer-events: none; }
+  .hero__grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+  .hero__badges { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.4rem; }
+  .hero__title .line { display: block; }
+  .hero__lead { margin-top: 1.4rem; }
+  .hero__buy { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin-top: 2rem; }
+  .price { display: flex; flex-direction: column; }
+  .price__value { font-family: var(--font-display); font-size: 2rem; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .price__note { font-size: .82rem; color: var(--muted); }
+  .hero__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 2.5rem; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; max-width: 520px; }
+  .hero__stats div { background: var(--bg-2); padding: 1rem; }
+  .hero__stats dt { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; font-weight: 600; }
+  .hero__stats dd { margin: .2rem 0 0; font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+
+  .hero__visual { position: relative; aspect-ratio: 1 / 1; max-width: 560px; width: 100%; justify-self: center; }
+  .hero__visual .ring { position: absolute; inset: 6%; border-radius: 50%; border: 1px solid rgba(0,184,252,.25); animation: spin 40s linear infinite; }
+  .hero__visual .ring::before { content: ""; position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 18px var(--accent); }
+  .hero__visual .ring--2 { inset: 16%; border-style: dashed; border-color: rgba(255,255,255,.08); animation-duration: 60s; animation-direction: reverse; }
+  .hero__visual .ring--2::before { display: none; }
+  .headset { position: absolute; inset: 0; width: 100%; height: 100%; animation: float 7s ease-in-out infinite; filter: drop-shadow(0 40px 60px rgba(0,0,0,.6)); will-change: transform; }
+  .headset .wave { transform-origin: center; animation: pulse 2.8s var(--ease) infinite; opacity: 0; }
+  .headset .wave--2 { animation-delay: .9s; }
+  .headset .wave--3 { animation-delay: 1.8s; }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  @keyframes pulse { 0% { opacity: .9; transform: scale(.85); } 100% { opacity: 0; transform: scale(1.25); } }
+
+  /* ---------- Sections ---------- */
+  .section { padding: clamp(4rem, 9vw, 7.5rem) 0; position: relative; }
+  .section--alt { background: var(--bg-2); border-block: 1px solid var(--line); }
+  .section__head { display: grid; gap: 1rem; margin-bottom: clamp(2.2rem, 5vw, 3.5rem); max-width: 760px; }
+
+  /* ---------- 3. Grille technologies ---------- */
+  .tech-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+  .tech-card { position: relative; display: flex; flex-direction: column; gap: .9rem; padding: 1.75rem 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; transition: transform .4s var(--ease), border-color .4s var(--ease), background-color .4s var(--ease); }
+  .tech-card::before { content: ""; position: absolute; inset: 0; background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(0,184,252,.14), transparent 45%); opacity: 0; transition: opacity .4s var(--ease); pointer-events: none; }
+  .tech-card:hover { transform: translateY(-6px); border-color: rgba(0,184,252,.5); background: var(--surface-2); }
+  .tech-card:hover::before { opacity: 1; }
+  .tech-card__icon { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: rgba(0,184,252,.1); border: 1px solid rgba(0,184,252,.3); color: var(--accent); }
+  .tech-card__icon svg { width: 26px; height: 26px; }
+  .tech-card__metric { font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .tech-card__metric small { font-size: 1rem; font-weight: 700; color: var(--muted); margin-left: .25rem; letter-spacing: 0; }
+  .tech-card p { margin: 0; color: var(--muted); font-size: .96rem; }
+
+  /* ---------- 4. Caractéristiques ---------- */
+  .specs { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+  .specs__aside { position: sticky; top: calc(var(--nav-h) + 2rem); }
+  .specs__aside .lead { margin-top: 1rem; }
+  .compat { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; list-style: none; padding: 0; }
+  .table-wrap { border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; background: var(--surface); }
+  .spec-table { width: 100%; border-collapse: collapse; font-size: .97rem; }
+  .spec-table caption { text-align: left; padding: 1.1rem 1.5rem; font-weight: 700; font-family: var(--font-display); border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  .spec-table th, .spec-table td { text-align: left; vertical-align: top; padding: 1rem 1.5rem; border-bottom: 1px solid var(--line); }
+  .spec-table tbody tr:last-child th, .spec-table tbody tr:last-child td { border-bottom: 0; }
+  .spec-table th { width: 36%; color: var(--muted); font-weight: 600; font-size: .9rem; }
+  .spec-table td { color: var(--text); }
+  .spec-table td ul { margin: 0; padding-left: 1.1rem; }
+  .spec-table td li + li { margin-top: .2rem; }
+  .spec-table tbody tr { transition: background-color .2s; }
+  .spec-table tbody tr:hover { background: rgba(0,184,252,.05); }
+  .spec-group th[scope="rowgroup"] { color: var(--accent); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; background: rgba(0,184,252,.04); padding-block: .7rem; }
+
+  /* ---------- 5. Sélecteur de connexion ---------- */
+  .modes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+  .tablist { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; margin-bottom: 2rem; }
+  .tablist__indicator { position: absolute; top: 6px; bottom: 6px; left: 6px; width: calc((100% - 12px) / 3); border-radius: 999px; background: var(--accent); box-shadow: 0 6px 20px -6px var(--accent-glow); transition: transform .45s var(--ease); z-index: 0; }
+  .tab { position: relative; z-index: 1; min-height: 46px; padding: .5rem .75rem; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-weight: 700; font-size: .95rem; cursor: pointer; transition: color .3s var(--ease); white-space: nowrap; }
+  .tab:hover { color: var(--text); }
+  .tab[aria-selected="true"] { color: var(--accent-ink); }
+  .tabpanel { animation: panelIn .5s var(--ease); }
+  .tabpanel[hidden] { display: none; }
+  .tabpanel .h3 { font-size: clamp(1.4rem, 1.5vw + 1rem, 2rem); }
+  .tabpanel p { color: var(--muted); margin: .9rem 0 0; }
+  .mode-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin: 1.5rem 0 0; }
+  .mode-facts div { padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .mode-facts dt { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; font-weight: 600; }
+  .mode-facts dd { margin: .25rem 0 0; font-weight: 700; }
+  @keyframes panelIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+  .mode-visual { position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius-lg); border: 1px solid var(--line); background: radial-gradient(circle at 50% 40%, rgba(0,184,252,.12), transparent 60%), var(--surface); overflow: hidden; }
+  .mode-visual svg { width: 100%; height: 100%; }
+  .mode-visual .scene { opacity: 0; transition: opacity .5s var(--ease); }
+  .mode-visual .scene.is-active { opacity: 1; }
+  .mode-visual .sig { stroke-dasharray: 6 10; animation: dash 1.2s linear infinite; }
+  .mode-visual .arc { opacity: 0; animation: arc 2.4s var(--ease) infinite; }
+  .mode-visual .arc--2 { animation-delay: .6s; }
+  .mode-visual .arc--3 { animation-delay: 1.2s; }
+  .mode-visual .range { stroke-dasharray: 4 6; }
+  .mode-visual__label { position: absolute; left: 1rem; bottom: 1rem; }
+  @keyframes dash { to { stroke-dashoffset: -32; } }
+  @keyframes arc { 0% { opacity: 0; } 30% { opacity: 1; } 100% { opacity: 0; } }
+
+  /* ---------- 6. Pied de page / achat ---------- */
+  .buy { padding: clamp(4rem, 9vw, 7rem) 0 2.5rem; background: linear-gradient(180deg, var(--bg) 0%, #06090c 100%); border-top: 1px solid var(--line); }
+  .buy__card { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: center; padding: clamp(1.75rem, 4vw, 3rem); border-radius: 28px; border: 1px solid rgba(0,184,252,.35); background: radial-gradient(600px circle at 100% 0%, rgba(0,184,252,.18), transparent 60%), var(--surface); }
+  .buy__list { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .6rem; }
+  .buy__list li { display: flex; gap: .7rem; align-items: flex-start; color: var(--text); }
+  .buy__list svg { flex: none; width: 20px; height: 20px; color: var(--accent); margin-top: .2rem; }
+  .buy__action { display: grid; gap: 1rem; justify-items: start; padding: 1.5rem; border-radius: var(--radius-lg); background: rgba(0,0,0,.28); border: 1px solid var(--line); }
+  .buy__action .btn { width: 100%; }
+  .buy__sku { font-size: .85rem; color: var(--muted); }
+  .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+  .footer-bottom nav ul { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+  .footer-bottom a { text-decoration: none; }
+  .footer-bottom a:hover { color: var(--accent); }
+
+  /* Barre d'achat mobile */
+  .mobile-buy { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: none; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 1.25rem calc(.75rem + env(safe-area-inset-bottom)); background: rgba(10,12,15,.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-top: 1px solid var(--line); transform: translateY(110%); transition: transform .4s var(--ease); }
+  .mobile-buy.is-visible { transform: none; }
+  .mobile-buy strong { display: block; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+  .mobile-buy span { font-size: .78rem; color: var(--muted); }
+
+  /* Toast */
+  .toast { position: fixed; left: 50%; bottom: 1.5rem; z-index: 80; display: flex; align-items: center; gap: .7rem; padding: .9rem 1.25rem; border-radius: 14px; background: var(--surface-2); border: 1px solid rgba(0,184,252,.45); box-shadow: 0 20px 50px -10px rgba(0,0,0,.6); font-weight: 600; transform: translate(-50%, 150%); opacity: 0; transition: transform .45s var(--ease), opacity .45s var(--ease); max-width: calc(100% - 2rem); }
+  .toast.is-visible { transform: translate(-50%, 0); opacity: 1; }
+  .toast svg { width: 20px; height: 20px; color: var(--accent); flex: none; }
+
+  /* Révélation au scroll */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: var(--d, 0s); }
+  .reveal.is-in { opacity: 1; transform: none; }
+  .no-js .reveal { opacity: 1; transform: none; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1080px) {
+    .tech-grid { grid-template-columns: repeat(2, 1fr); }
+    .nav__price { display: none; }
+  }
+  @media (max-width: 900px) {
+    .hero__grid { grid-template-columns: 1fr; }
+    .hero__visual { order: -1; max-width: 420px; }
+    .specs { grid-template-columns: 1fr; }
+    .specs__aside { position: static; }
+    .modes { grid-template-columns: 1fr; }
+    .buy__card { grid-template-columns: 1fr; }
+    .nav__toggle { display: inline-flex; }
+    .nav__links { position: absolute; top: var(--nav-h); left: 0; right: 0; flex-direction: column; gap: 0; padding: .75rem 1.25rem 1.25rem; background: rgba(10,12,15,.97); border-bottom: 1px solid var(--line); transform: translateY(-8px); opacity: 0; visibility: hidden; transition: transform .3s var(--ease), opacity .3s var(--ease), visibility .3s; }
+    .nav__links.is-open { transform: none; opacity: 1; visibility: visible; }
+    .nav__links a { padding: .85rem 1rem; font-size: 1rem; }
+  }
+  @media (max-width: 640px) {
+    .container { width: min(1200px, 100% - 2rem); }
+    .tech-grid { grid-template-columns: 1fr; }
+    .hero__stats { grid-template-columns: repeat(3, 1fr); }
+    .hero__stats dd { font-size: 1.1rem; }
+    .hero__buy .btn { flex: 1 1 100%; }
+    .nav__cta .btn { display: none; }
+    .spec-table th, .spec-table td { display: block; width: 100%; padding: .35rem 1.1rem; }
+    .spec-table th { padding-top: 1rem; border-bottom: 0; }
+    .spec-table td { padding-bottom: 1rem; }
+    .spec-group th[scope="rowgroup"] { padding: .7rem 1.1rem; }
+    .spec-table caption { padding: 1rem 1.1rem; }
+    .tab { font-size: .82rem; padding-inline: .25rem; }
+    .mode-facts { grid-template-columns: 1fr; }
+    .mobile-buy { display: flex; }
+    body { padding-bottom: 76px; }
+    .toast { bottom: 6rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+    .reveal { opacity: 1; transform: none; }
+    .headset .wave, .mode-visual .arc { opacity: .5; }
+  }
+</style>
+</head>
+<body class="no-js">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<!-- ============ 1. NAVIGATION STICKY ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="PRO X 2 LIGHTSPEED, retour en haut">
+      <span class="brand__mark" aria-hidden="true">G</span>
+      <span>PRO X 2 <span class="accent">LIGHTSPEED</span></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#technologies">Technologies</a></li>
+        <li><a href="#connectivite">Connectivité</a></li>
+        <li><a href="#caracteristiques">Caractéristiques</a></li>
+        <li><a href="#acheter">Acheter</a></li>
+      </ul>
+    </nav>
+    <div class="nav__cta">
+      <span class="nav__price" aria-hidden="true">229,99 €</span>
+      <button class="btn btn--primary btn--sm js-add-to-cart" type="button">
+        Ajouter au panier <span class="cart-count js-cart-count" hidden aria-label="articles dans le panier">0</span>
+      </button>
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ============ 2. HERO ============ -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div>
+        <div class="hero__badges reveal">
+          <span class="badge badge--accent">Conçu pour l'e-sport</span>
+          <span class="badge">Sans fil</span>
+          <span class="badge">Réf. 981-001263</span>
+        </div>
+        <h1 class="h1 hero__title" id="hero-title">
+          <span class="line reveal" style="--d:.05s">Entendez tout.</span>
+          <span class="line reveal accent" style="--d:.15s">Gagnez le reste.</span>
+        </h1>
+        <p class="lead hero__lead reveal" style="--d:.25s">
+          Le casque sans fil PRO X 2 LIGHTSPEED associe des transducteurs en graphène de 50&nbsp;mm, jusqu'à 50&nbsp;heures d'autonomie et une connectivité triple mode pour suivre chaque partie, sur PC comme sur console.
+        </p>
+        <div class="hero__buy reveal" style="--d:.35s">
+          <div class="price">
+            <span class="price__value">229,99&nbsp;€</span>
+            <span class="price__note">Prix indicatif TTC</span>
+          </div>
+          <button class="btn btn--primary js-add-to-cart" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L22 7H6"/></svg>
+            Ajouter au panier
+          </button>
+          <a class="btn btn--ghost" href="#caracteristiques">Voir la fiche technique</a>
+        </div>
+        <dl class="hero__stats reveal" style="--d:.45s">
+          <div><dt>Transducteurs</dt><dd>50 mm</dd></div>
+          <div><dt>Autonomie</dt><dd>50 h</dd></div>
+          <div><dt>Poids</dt><dd>345 g</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__visual reveal" style="--d:.2s">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="ring ring--2" aria-hidden="true"></div>
+        <svg class="headset" viewBox="0 0 400 400" role="img" aria-labelledby="headset-title">
+          <title id="headset-title">Illustration stylisée du casque PRO X 2 LIGHTSPEED avec son micro détachable</title>
+          <defs>
+            <linearGradient id="g-metal" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3a4552"/>
+              <stop offset=".5" stop-color="#1c232c"/>
+              <stop offset="1" stop-color="#0e1318"/>
+            </linearGradient>
+            <linearGradient id="g-cup" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2a323c"/>
+              <stop offset="1" stop-color="#0d1116"/>
+            </linearGradient>
+            <linearGradient id="g-band" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#5b6775"/>
+              <stop offset=".5" stop-color="#c9d2dc"/>
+              <stop offset="1" stop-color="#5b6775"/>
+            </linearGradient>
+            <radialGradient id="g-glow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#00b8fc" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#00b8fc" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <!-- ondes sonores -->
+          <g fill="none" stroke="#00b8fc" stroke-width="2">
+            <circle class="wave" cx="200" cy="245" r="150"/>
+            <circle class="wave wave--2" cx="200" cy="245" r="150"/>
+            <circle class="wave wave--3" cx="200" cy="245" r="150"/>
+          </g>
+          <!-- arceau aluminium / acier -->
+          <path d="M92 230 C 86 110, 150 62, 200 62 C 250 62, 314 110, 308 230" fill="none" stroke="url(#g-band)" stroke-width="9" stroke-linecap="round"/>
+          <path d="M108 214 C 108 128, 160 88, 200 88 C 240 88, 292 128, 292 214" fill="none" stroke="#1a2028" stroke-width="20" stroke-linecap="round"/>
+          <path d="M108 214 C 108 128, 160 88, 200 88 C 240 88, 292 128, 292 214" fill="none" stroke="#2c3540" stroke-width="2" stroke-dasharray="3 5"/>
+          <!-- charnières pivotantes -->
+          <rect x="82" y="214" width="22" height="34" rx="6" fill="url(#g-metal)" stroke="#4a5563"/>
+          <rect x="296" y="214" width="22" height="34" rx="6" fill="url(#g-metal)" stroke="#4a5563"/>
+          <!-- écouteur gauche -->
+          <g>
+            <rect x="52" y="236" width="98" height="124" rx="44" fill="#0b0f13"/>
+            <rect x="62" y="232" width="92" height="124" rx="42" fill="url(#g-cup)" stroke="#3a4552"/>
+            <rect x="80" y="258" width="56" height="72" rx="26" fill="#0e1318" stroke="#2a333e"/>
+            <circle cx="108" cy="294" r="18" fill="url(#g-glow)" opacity=".55"/>
+            <text x="108" y="301" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="900" font-size="20" fill="#00b8fc">G</text>
+          </g>
+          <!-- écouteur droit -->
+          <g>
+            <rect x="250" y="236" width="98" height="124" rx="44" fill="#0b0f13"/>
+            <rect x="246" y="232" width="92" height="124" rx="42" fill="url(#g-cup)" stroke="#3a4552"/>
+            <rect x="264" y="258" width="56" height="72" rx="26" fill="#0e1318" stroke="#2a333e"/>
+            <circle cx="292" cy="294" r="18" fill="url(#g-glow)" opacity=".55"/>
+            <text x="292" y="301" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="900" font-size="20" fill="#00b8fc">G</text>
+          </g>
+          <!-- micro détachable -->
+          <path d="M74 320 C 60 352, 92 382, 150 376" fill="none" stroke="#2f3843" stroke-width="7" stroke-linecap="round"/>
+          <rect x="146" y="366" width="30" height="18" rx="9" fill="#1a2028" stroke="#00b8fc" stroke-width="1.5"/>
+          <circle cx="170" cy="375" r="3" fill="#00b8fc"/>
+          <!-- coussinets (aperçu) -->
+          <rect x="62" y="232" width="10" height="124" rx="5" fill="#222a33"/>
+          <rect x="328" y="232" width="10" height="124" rx="5" fill="#222a33"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. TECHNOLOGIES CLÉS ============ -->
+  <section class="section section--alt" id="technologies" aria-labelledby="tech-title">
+    <div class="container">
+      <header class="section__head">
+        <p class="eyebrow reveal">Technologies clés</p>
+        <h2 class="h2 reveal" id="tech-title">Quatre technologies, <span class="accent">un seul objectif&nbsp;: la précision.</span></h2>
+        <p class="lead reveal">Chaque composant du PRO X 2 LIGHTSPEED répond à un besoin concret du joueur compétitif&nbsp;: entendre juste, jouer longtemps, se connecter partout et être compris par son équipe.</p>
+      </header>
+
+      <div class="tech-grid">
+        <article class="tech-card reveal" style="--d:0s">
+          <div class="tech-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/><path d="M12 7l4.33 2.5v5L12 17l-4.33-2.5v-5z"/></svg>
+          </div>
+          <div class="tech-card__metric">50<small>mm</small></div>
+          <h3 class="h3">Transducteurs en graphène</h3>
+          <p>Des transducteurs graphène de 50&nbsp;mm à faible distorsion pour une restitution précise des sons en jeu.</p>
+        </article>
+
+        <article class="tech-card reveal" style="--d:.08s">
+          <div class="tech-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 10v4M9.5 10v4M13 10v4"/></svg>
+          </div>
+          <div class="tech-card__metric"><span class="js-count" data-to="50">50</span><small>h</small></div>
+          <h3 class="h3">Autonomie longue durée</h3>
+          <p>Jusqu'à 50&nbsp;heures d'utilisation en sans fil pour enchaîner les sessions d'entraînement et les tournois.</p>
+        </article>
+
+        <article class="tech-card reveal" style="--d:.16s">
+          <div class="tech-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14 0"/><path d="M8.5 16.1a6 6 0 0 1 7 0"/><path d="M1.5 9a16 16 0 0 1 21 0"/><circle cx="12" cy="20" r="1"/></svg>
+          </div>
+          <div class="tech-card__metric">3<small>modes</small></div>
+          <h3 class="h3">Connectivité triple mode</h3>
+          <p>LIGHTSPEED 2,4&nbsp;GHz (portée jusqu'à 30&nbsp;m), Bluetooth et filaire Jack 3,5&nbsp;mm.</p>
+        </article>
+
+        <article class="tech-card reveal" style="--d:.24s">
+          <div class="tech-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4M8 22h8"/></svg>
+          </div>
+          <div class="tech-card__metric">VO!CE</div>
+          <h3 class="h3">Micro Blue VO!CE</h3>
+          <p>Micro cardioïde détachable doté de la technologie Blue VO!CE pour des annonces claires à votre équipe.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. SÉLECTEUR DE CONNEXION ============ -->
+  <section class="section" id="connectivite" aria-labelledby="modes-title">
+    <div class="container">
+      <header class="section__head">
+        <p class="eyebrow reveal">Connectivité</p>
+        <h2 class="h2 reveal" id="modes-title">Un casque, <span class="accent">trois façons de se connecter.</span></h2>
+        <p class="lead reveal">Choisissez un mode pour découvrir comment le PRO X 2 LIGHTSPEED s'adapte à votre installation.</p>
+      </header>
+
+      <div class="modes">
+        <div class="reveal">
+          <div class="tablist" role="tablist" aria-label="Modes de connexion">
+            <span class="tablist__indicator" aria-hidden="true"></span>
+            <button class="tab" role="tab" id="tab-lightspeed" aria-controls="panel-lightspeed" aria-selected="true" tabindex="0" data-scene="lightspeed">LIGHTSPEED</button>
+            <button class="tab" role="tab" id="tab-bluetooth" aria-controls="panel-bluetooth" aria-selected="false" tabindex="-1" data-scene="bluetooth">Bluetooth</button>
+            <button class="tab" role="tab" id="tab-jack" aria-controls="panel-jack" aria-selected="false" tabindex="-1" data-scene="jack">Jack 3,5 mm</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-lightspeed" aria-labelledby="tab-lightspeed" tabindex="0">
+            <h3 class="h3">LIGHTSPEED 2,4&nbsp;GHz</h3>
+            <p>Le mode sans fil dédié au jeu. Vous restez libre de vos mouvements jusqu'à 30&nbsp;mètres de votre plateforme, sans câble pour vous gêner pendant la partie.</p>
+            <dl class="mode-facts">
+              <div><dt>Type</dt><dd>Sans fil 2,4 GHz</dd></div>
+              <div><dt>Portée</dt><dd>Jusqu'à 30 m</dd></div>
+              <div><dt>Autonomie</dt><dd>Jusqu'à 50 h</dd></div>
+              <div><dt>Usage idéal</dt><dd>Sessions de jeu</dd></div>
+            </dl>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-bluetooth" aria-labelledby="tab-bluetooth" tabindex="0" hidden>
+            <h3 class="h3">Bluetooth</h3>
+            <p>Connectez votre mobile en Bluetooth pour garder le même casque entre deux parties&nbsp;: appels, musique ou vocal d'équipe en déplacement.</p>
+            <dl class="mode-facts">
+              <div><dt>Type</dt><dd>Sans fil Bluetooth</dd></div>
+              <div><dt>Autonomie</dt><dd>Jusqu'à 50 h</dd></div>
+              <div><dt>Appareil</dt><dd>Mobile</dd></div>
+              <div><dt>Usage idéal</dt><dd>Nomade</dd></div>
+            </dl>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-jack" aria-labelledby="tab-jack" tabindex="0" hidden>
+            <h3 class="h3">Filaire Jack 3,5&nbsp;mm</h3>
+            <p>Branchez le casque en Jack 3,5&nbsp;mm pour une connexion filaire, pratique sur les configurations où le sans-fil n'est pas souhaité.</p>
+            <dl class="mode-facts">
+              <div><dt>Type</dt><dd>Filaire</dd></div>
+              <div><dt>Connecteur</dt><dd>Jack 3,5 mm</dd></div>
+              <div><dt>Avantage</dt><dd>Branchement direct</dd></div>
+              <div><dt>Usage idéal</dt><dd>Poste fixe</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="mode-visual reveal" style="--d:.1s" aria-hidden="true">
+          <svg viewBox="0 0 400 300">
+            <!-- Casque (commun) -->
+            <g transform="translate(60 110)">
+              <path d="M8 46 C 6 10, 26 0, 40 0 C 54 0, 74 10, 72 46" fill="none" stroke="#c9d2dc" stroke-width="5" stroke-linecap="round"/>
+              <rect x="0" y="40" width="24" height="40" rx="11" fill="#1d242d" stroke="#3a4552"/>
+              <rect x="56" y="40" width="24" height="40" rx="11" fill="#1d242d" stroke="#3a4552"/>
+              <text x="40" y="104" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#a3adba">CASQUE</text>
+            </g>
+
+            <!-- Scène LIGHTSPEED -->
+            <g class="scene is-active" data-scene="lightspeed">
+              <circle cx="100" cy="150" r="120" fill="none" stroke="#00b8fc" stroke-opacity=".25" class="range"/>
+              <g fill="none" stroke="#00b8fc" stroke-width="3" stroke-linecap="round">
+                <path class="arc" d="M160 125 a 30 30 0 0 1 0 50"/>
+                <path class="arc arc--2" d="M175 110 a 50 50 0 0 1 0 80"/>
+                <path class="arc arc--3" d="M190 95 a 70 70 0 0 1 0 110"/>
+              </g>
+              <g transform="translate(270 115)">
+                <rect x="0" y="0" width="90" height="62" rx="6" fill="#161b22" stroke="#3a4552"/>
+                <rect x="8" y="8" width="74" height="40" rx="3" fill="#0e1318"/>
+                <rect x="30" y="62" width="30" height="6" fill="#3a4552"/>
+                <rect x="72" y="40" width="10" height="16" rx="2" fill="#00b8fc"/>
+                <text x="45" y="92" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#a3adba">PC / CONSOLE</text>
+              </g>
+              <text x="100" y="42" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#00b8fc">Portée jusqu'à 30 m</text>
+            </g>
+
+            <!-- Scène Bluetooth -->
+            <g class="scene" data-scene="bluetooth">
+              <line x1="150" y1="150" x2="285" y2="150" stroke="#00b8fc" stroke-width="3" class="sig" stroke-linecap="round"/>
+              <g transform="translate(205 128)">
+                <circle cx="12" cy="12" r="18" fill="#0a0c0f" stroke="#00b8fc" stroke-width="2"/>
+                <path d="M6 7l12 10-6 5V2l6 5-12 10" fill="none" stroke="#00b8fc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+              </g>
+              <g transform="translate(295 100)">
+                <rect x="0" y="0" width="50" height="96" rx="10" fill="#161b22" stroke="#3a4552"/>
+                <rect x="6" y="10" width="38" height="70" rx="4" fill="#0e1318"/>
+                <circle cx="25" cy="88" r="3" fill="#3a4552"/>
+                <text x="25" y="122" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#a3adba">MOBILE</text>
+              </g>
+            </g>
+
+            <!-- Scène Jack -->
+            <g class="scene" data-scene="jack">
+              <path d="M80 190 C 80 250, 200 250, 230 200 S 280 150, 300 150" fill="none" stroke="#c9d2dc" stroke-width="4" stroke-linecap="round"/>
+              <path d="M80 190 C 80 250, 200 250, 230 200 S 280 150, 300 150" fill="none" stroke="#00b8fc" stroke-width="2" class="sig" stroke-linecap="round"/>
+              <g transform="translate(300 140)">
+                <rect x="0" y="0" width="26" height="20" rx="4" fill="#1d242d" stroke="#3a4552"/>
+                <rect x="26" y="7" width="18" height="6" rx="2" fill="#c9d2dc"/>
+                <rect x="34" y="7" width="2" height="6" fill="#0a0c0f"/>
+                <rect x="39" y="7" width="2" height="6" fill="#0a0c0f"/>
+              </g>
+              <text x="320" y="190" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#a3adba">JACK 3,5 MM</text>
+            </g>
+          </svg>
+          <span class="badge badge--accent mode-visual__label" id="mode-label">Mode actif : LIGHTSPEED</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. CARACTÉRISTIQUES TECHNIQUES ============ -->
+  <section class="section section--alt" id="caracteristiques" aria-labelledby="specs-title">
+    <div class="container specs">
+      <div class="specs__aside">
+        <p class="eyebrow reveal">Fiche technique</p>
+        <h2 class="h2 reveal" id="specs-title">Caractéristiques techniques</h2>
+        <p class="lead reveal">Toutes les spécifications du PRO X 2 LIGHTSPEED, référence 981-001263.</p>
+        <ul class="compat reveal" aria-label="Plateformes compatibles">
+          <li class="badge">PC</li>
+          <li class="badge">PS5</li>
+          <li class="badge">PS4</li>
+          <li class="badge">Nintendo Switch</li>
+          <li class="badge">Mobile</li>
+        </ul>
+      </div>
+
+      <div class="table-wrap reveal" style="--d:.1s">
+        <table class="spec-table">
+          <caption>PRO X 2 LIGHTSPEED · 981-001263</caption>
+          <tbody>
+            <tr class="spec-group"><th scope="rowgroup" colspan="2">Général</th></tr>
+            <tr><th scope="row">Produit</th><td>PRO X 2 LIGHTSPEED, casque gaming sans fil conçu pour l'e-sport</td></tr>
+            <tr><th scope="row">Référence</th><td>981-001263</td></tr>
+            <tr><th scope="row">Prix indicatif</th><td>229,99 €</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="spec-group"><th scope="rowgroup" colspan="2">Audio</th></tr>
+            <tr><th scope="row">Transducteurs</th><td>Graphène 50 mm (faible distorsion, précision des sons en jeu)</td></tr>
+            <tr><th scope="row">Audio spatial</th><td>DTS Headphone:X 2.0 (PC via G HUB)</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="spec-group"><th scope="rowgroup" colspan="2">Microphone</th></tr>
+            <tr><th scope="row">Type</th><td>Détachable, cardioïde</td></tr>
+            <tr><th scope="row">Technologie</th><td>Blue VO!CE</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="spec-group"><th scope="rowgroup" colspan="2">Connectivité et autonomie</th></tr>
+            <tr><th scope="row">Modes de connexion</th><td>
+              <ul>
+                <li>LIGHTSPEED 2,4 GHz (portée jusqu'à 30 m)</li>
+                <li>Bluetooth</li>
+                <li>Filaire Jack 3,5 mm</li>
+              </ul>
+            </td></tr>
+            <tr><th scope="row">Autonomie</th><td>Jusqu'à 50 heures en sans fil</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="spec-group"><th scope="rowgroup" colspan="2">Confort et construction</th></tr>
+            <tr><th scope="row">Poids</th><td>345 g</td></tr>
+            <tr><th scope="row">Arceau</th><td>Aluminium et acier</td></tr>
+            <tr><th scope="row">Charnières</th><td>Pivotantes</td></tr>
+            <tr><th scope="row">Coussinets</th><td>Mousse à mémoire de forme, similicuir, avec une paire de rechange en velours</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="spec-group"><th scope="rowgroup" colspan="2">Compatibilité</th></tr>
+            <tr><th scope="row">Plateformes</th><td>PC, PS5, PS4, Nintendo Switch, mobile</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 6. PIED DE PAGE / ACHAT ============ -->
+<footer class="buy" id="acheter" aria-labelledby="buy-title">
+  <div class="container">
+    <div class="buy__card reveal">
+      <div>
+        <p class="eyebrow">Prêt pour le prochain match</p>
+        <h2 class="h2" id="buy-title">PRO X 2 <span class="accent">LIGHTSPEED</span></h2>
+        <ul class="buy__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Transducteurs graphène 50 mm</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Jusqu'à 50 h d'autonomie en sans fil</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>LIGHTSPEED, Bluetooth et Jack 3,5 mm</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Paire de coussinets en velours incluse en rechange</li>
+        </ul>
+      </div>
+      <div class="buy__action">
+        <div class="price">
+          <span class="price__value">229,99&nbsp;€</span>
+          <span class="price__note">Prix indicatif TTC</span>
+        </div>
+        <button class="btn btn--primary js-add-to-cart" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L22 7H6"/></svg>
+          Ajouter au panier
+        </button>
+        <span class="buy__sku">Réf. 981-001263 · PC, PS5, PS4, Nintendo Switch, mobile</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p style="margin:0">Page produit de démonstration · PRO X 2 LIGHTSPEED</p>
+      <nav aria-label="Liens de pied de page">
+        <ul>
+          <li><a href="#technologies">Technologies</a></li>
+          <li><a href="#connectivite">Connectivité</a></li>
+          <li><a href="#caracteristiques">Caractéristiques</a></li>
+          <li><a href="#top">Haut de page</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Barre d'achat mobile -->
+<div class="mobile-buy" id="mobile-buy" aria-hidden="true">
+  <div>
+    <strong>229,99 €</strong>
+    <span>PRO X 2 LIGHTSPEED</span>
+  </div>
+  <button class="btn btn--primary btn--sm js-add-to-cart" type="button" tabindex="-1">Ajouter au panier</button>
+</div>
+
+<!-- Notification -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+  <span id="toast-text"></span>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  document.body.classList.remove("no-js");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* --- Navigation : état au scroll, menu mobile, lien actif --- */
+  var nav = document.getElementById("nav");
+  var toggle = document.getElementById("nav-toggle");
+  var links = document.getElementById("nav-links");
+  var mobileBuy = document.getElementById("mobile-buy");
+  var hero = document.getElementById("top");
+  var buySection = document.getElementById("acheter");
+
+  function setMenu(open) {
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    links.classList.toggle("is-open", open);
+  }
+  toggle.addEventListener("click", function () {
+    setMenu(toggle.getAttribute("aria-expanded") !== "true");
+  });
+  links.addEventListener("click", function (e) {
+    if (e.target.closest("a")) setMenu(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+
+  var ticking = false;
+  function onScroll() {
+    var y = window.scrollY;
+    nav.classList.toggle("is-scrolled", y > 8);
+    var pastHero = y > hero.offsetTop + hero.offsetHeight - 120;
+    var atBuy = buySection.getBoundingClientRect().top < window.innerHeight - 80;
+    var showBar = pastHero && !atBuy;
+    mobileBuy.classList.toggle("is-visible", showBar);
+    mobileBuy.setAttribute("aria-hidden", String(!showBar));
+    mobileBuy.querySelector("button").tabIndex = showBar ? 0 : -1;
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { window.requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive: true });
+  onScroll();
+
+  var navAnchors = Array.prototype.slice.call(links.querySelectorAll("a"));
+  if ("IntersectionObserver" in window) {
+    var sectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        navAnchors.forEach(function (a) {
+          var active = a.getAttribute("href") === "#" + entry.target.id;
+          a.classList.toggle("is-active", active);
+          if (active) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    navAnchors.forEach(function (a) {
+      var target = document.querySelector(a.getAttribute("href"));
+      if (target) sectionObserver.observe(target);
+    });
+  }
+
+  /* --- Révélation au scroll --- */
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    var revealObserver = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-in");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    reveals.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-in"); });
+  }
+
+  /* --- Compteur animé (autonomie 50 h) --- */
+  var counters = document.querySelectorAll(".js-count");
+  function animateCount(el) {
+    var to = parseInt(el.getAttribute("data-to"), 10);
+    if (reduceMotion) { el.textContent = to; return; }
+    var start = null, duration = 1400;
+    function step(ts) {
+      if (start === null) start = ts;
+      var p = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(eased * to);
+      if (p < 1) window.requestAnimationFrame(step);
+    }
+    el.textContent = "0";
+    window.requestAnimationFrame(step);
+  }
+  if ("IntersectionObserver" in window) {
+    var countObserver = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { animateCount(entry.target); obs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { countObserver.observe(el); });
+  }
+
+  /* --- Halo qui suit la souris sur les cartes --- */
+  document.querySelectorAll(".tech-card").forEach(function (card) {
+    card.addEventListener("pointermove", function (e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      card.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+  });
+
+  /* --- Sélecteur de mode de connexion (onglets ARIA) --- */
+  var tablist = document.querySelector('[role="tablist"]');
+  var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+  var indicator = tablist.querySelector(".tablist__indicator");
+  var scenes = document.querySelectorAll(".mode-visual .scene");
+  var modeLabel = document.getElementById("mode-label");
+
+  function selectTab(tab, focus) {
+    var index = tabs.indexOf(tab);
+    tabs.forEach(function (t) {
+      var selected = t === tab;
+      t.setAttribute("aria-selected", String(selected));
+      t.tabIndex = selected ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !selected;
+    });
+    indicator.style.transform = "translateX(" + (index * 100) + "%)";
+    var sceneName = tab.getAttribute("data-scene");
+    scenes.forEach(function (s) {
+      s.classList.toggle("is-active", s.getAttribute("data-scene") === sceneName);
+    });
+    modeLabel.textContent = "Mode actif : " + tab.textContent.trim();
+    if (focus) tab.focus();
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () { selectTab(tab, false); });
+  });
+  tablist.addEventListener("keydown", function (e) {
+    var current = tabs.indexOf(document.activeElement);
+    if (current === -1) return;
+    var next = null;
+    if (e.key === "ArrowRight") next = (current + 1) % tabs.length;
+    else if (e.key === "ArrowLeft") next = (current - 1 + tabs.length) % tabs.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = tabs.length - 1;
+    if (next !== null) { e.preventDefault(); selectTab(tabs[next], true); }
+  });
+
+  /* --- Ajout au panier (démonstration) --- */
+  var cart = 0;
+  var toast = document.getElementById("toast");
+  var toastText = document.getElementById("toast-text");
+  var toastTimer = null;
+  var cartCounts = document.querySelectorAll(".js-cart-count");
+
+  function showToast(message) {
+    toastText.textContent = message;
+    toast.classList.add("is-visible");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toast.classList.remove("is-visible"); }, 2800);
+  }
+
+  document.querySelectorAll(".js-add-to-cart").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      cart += 1;
+      cartCounts.forEach(function (c) {
+        c.hidden = false;
+        c.textContent = cart;
+        c.setAttribute("aria-label", cart + (cart > 1 ? " articles" : " article") + " dans le panier");
+      });
+      showToast("PRO X 2 LIGHTSPEED ajouté au panier (" + cart + (cart > 1 ? " articles" : " article") + ")");
+      if (!reduceMotion && btn.animate) {
+        btn.animate([{ transform: "scale(1)" }, { transform: "scale(.94)" }, { transform: "scale(1)" }], { duration: 280, easing: "ease-out" });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

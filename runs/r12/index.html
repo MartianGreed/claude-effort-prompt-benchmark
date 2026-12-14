@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logitech G PRO X 2 LIGHTSPEED — Casque gaming sans fil</title>
+<style>
+:root{--bg:#0a0b0d;--panel:#121418;--line:#23262d;--txt:#e9ebef;--mut:#8b919c;--acc:#00e0ff;--acc2:#7cff4f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,11,13,.85);backdrop-filter:blur(10px);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:12px}
+.logo{font-weight:800;letter-spacing:.08em;font-size:14px}.logo b{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#001318;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:6px;border:0;cursor:pointer;font-size:15px;white-space:nowrap}
+.btn.sm{padding:8px 14px;font-size:13px}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.hero{padding:48px 0 32px;background:radial-gradient(ellipse at 70% 40%,rgba(0,224,255,.12),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.eyebrow{color:var(--acc);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(34px,5.4vw,64px);line-height:1.02;letter-spacing:-.02em;margin:12px 0 16px;font-weight:800}
+h1 span{color:var(--mut);font-weight:600;display:block;font-size:.45em;letter-spacing:.1em;margin-top:8px}
+.lead{color:#c3c8d0;font-size:18px;max-width:34em}
+.price{display:flex;align-items:baseline;gap:12px;margin:24px 0 20px;flex-wrap:wrap}
+.price strong{font-size:34px}.price small{color:var(--mut);font-size:13px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.ref{color:var(--mut);font-size:12px;margin-top:14px}
+.visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0 64px}
+.key{background:var(--panel);padding:22px 18px}
+.key .n{font-size:30px;font-weight:800;color:var(--txt)}.key .n i{font-style:normal;color:var(--acc);font-size:.6em;margin-left:3px}
+.key p{color:var(--mut);font-size:14px}
+section{padding:0 0 72px}
+h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.01em;margin-bottom:10px}
+.sub{color:var(--mut);margin-bottom:28px;max-width:40em}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.mode{background:var(--panel);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:16px;text-align:left;cursor:pointer;font:inherit;transition:.2s}
+.mode b{display:block;font-size:16px}.mode span{color:var(--mut);font-size:13px}
+.mode:hover{border-color:#3a3f48}
+.mode[aria-selected=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset,0 0 24px rgba(0,224,255,.15)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px;display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;min-height:200px}
+.panel svg{width:100%;max-width:200px;margin:auto}
+.panel h3{font-size:22px;margin-bottom:6px}.panel p{color:#c3c8d0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:12px;color:var(--mut)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px}
+.feat h3{font-size:18px;margin:10px 0 6px}.feat p{color:var(--mut);font-size:15px}
+.ico{width:36px;height:36px;border-radius:8px;background:rgba(0,224,255,.1);display:grid;place-items:center;color:var(--acc)}
+.compat{display:flex;flex-wrap:wrap;gap:10px}
+.compat div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 22px;font-weight:700;letter-spacing:.04em}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500;width:36%}
+.final{text-align:center;background:linear-gradient(180deg,var(--panel),var(--bg));border:1px solid var(--line);border-radius:12px;padding:48px 20px}
+.final .btn{margin-top:18px}
+footer{color:var(--mut);font-size:12px;padding:24px 0 40px;border-top:1px solid var(--line)}
+@media (max-width:900px){
+ .hero .wrap{grid-template-columns:1fr}.visual{order:-1;max-width:420px;margin:0 auto}
+ .keys{grid-template-columns:repeat(2,1fr)}.feats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+ .modes{grid-template-columns:1fr}.panel{grid-template-columns:1fr;padding:20px}.panel svg{max-width:140px}
+ .feats{grid-template-columns:1fr}.lead{font-size:16px}
+ th,td{display:block;width:100%;padding:6px 0}th{padding-top:14px;border:0}
+ header.top .logo{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="logo">LOGITECH <b>G</b> · PRO X 2</div><a class="btn sm" href="#achat">229,99 €</a></div></header>
+
+<div class="hero"><div class="wrap">
+ <div>
+  <div class="eyebrow">Casque gaming sans fil</div>
+  <h1>PRO X 2 LIGHTSPEED<span>CONÇU POUR LA COMPÉTITION</span></h1>
+  <p class="lead">Transducteurs en graphène 50 mm, 50 h d'autonomie et trois façons de se connecter. Un seul casque pour le PC, la console et le mobile.</p>
+  <div class="price"><strong>229,99 €</strong><small>Prix indicatif</small></div>
+  <div class="ctas"><a class="btn" href="#achat">Je le veux</a><a class="btn ghost" href="#modes">Voir les modes</a></div>
+  <p class="ref">Réf. 981-001263</p>
+ </div>
+ <div class="visual" aria-hidden="true">
+  <svg viewBox="0 0 400 400">
+   <defs>
+    <linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#3a3f48"/><stop offset=".5" stop-color="#9aa2ad"/><stop offset="1" stop-color="#2b2f36"/></linearGradient>
+    <radialGradient id="cup" cx=".4" cy=".35"><stop offset="0" stop-color="#2a2e35"/><stop offset="1" stop-color="#0c0d10"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#00e0ff" stop-opacity=".35"/><stop offset="1" stop-color="#00e0ff" stop-opacity="0"/></radialGradient>
+   </defs>
+   <circle cx="200" cy="215" r="170" fill="url(#glow)"/>
+   <path d="M88 220 C80 90 320 90 312 220" fill="none" stroke="url(#m)" stroke-width="10" stroke-linecap="round"/>
+   <path d="M108 200 C110 112 290 112 292 200" fill="none" stroke="#17191d" stroke-width="18" stroke-linecap="round"/>
+   <path d="M120 150 C160 118 240 118 280 150" fill="none" stroke="#2a2e35" stroke-width="3"/>
+   <g>
+    <rect x="78" y="200" width="20" height="40" rx="6" fill="url(#m)"/>
+    <rect x="302" y="200" width="20" height="40" rx="6" fill="url(#m)"/>
+   </g>
+   <g>
+    <ellipse cx="96" cy="275" rx="52" ry="66" fill="#111316"/>
+    <ellipse cx="96" cy="275" rx="44" ry="58" fill="url(#cup)" stroke="#2f343c" stroke-width="2"/>
+    <ellipse cx="96" cy="275" rx="22" ry="30" fill="none" stroke="#00e0ff" stroke-opacity=".7" stroke-width="2"/>
+    <text x="96" y="282" text-anchor="middle" fill="#00e0ff" font-weight="800" font-size="20" font-family="system-ui">G</text>
+   </g>
+   <g>
+    <ellipse cx="304" cy="275" rx="52" ry="66" fill="#111316"/>
+    <ellipse cx="304" cy="275" rx="44" ry="58" fill="url(#cup)" stroke="#2f343c" stroke-width="2"/>
+    <ellipse cx="304" cy="275" rx="22" ry="30" fill="none" stroke="#00e0ff" stroke-opacity=".7" stroke-width="2"/>
+    <text x="304" y="282" text-anchor="middle" fill="#00e0ff" font-weight="800" font-size="20" font-family="system-ui">G</text>
+   </g>
+   <path d="M70 315 C60 350 110 372 160 360" fill="none" stroke="#1c1f24" stroke-width="7" stroke-linecap="round"/>
+   <circle cx="164" cy="359" r="9" fill="#1c1f24" stroke="#3a3f48"/>
+  </svg>
+ </div>
+</div></div>
+
+<div class="wrap">
+ <div class="keys">
+  <div class="key"><div class="n">50<i>mm</i></div><p>Transducteurs en graphène</p></div>
+  <div class="key"><div class="n">50<i>h</i></div><p>D'autonomie sans fil, jusqu'à</p></div>
+  <div class="key"><div class="n">3<i>modes</i></div><p>LIGHTSPEED, Bluetooth, filaire</p></div>
+  <div class="key"><div class="n">345<i>g</i></div><p>Aluminium et acier</p></div>
+ </div>
+
+ <section id="modes">
+  <h2>Un casque, trois connexions</h2>
+  <p class="sub">Choisissez un mode pour voir comment le PRO X 2 s'adapte à votre installation.</p>
+  <div class="modes" role="tablist" aria-label="Modes de connexion">
+   <button class="mode" role="tab" aria-selected="true" data-m="0"><b>LIGHTSPEED</b><span>Sans fil 2,4 GHz</span></button>
+   <button class="mode" role="tab" aria-selected="false" data-m="1"><b>Bluetooth</b><span>Sans fil</span></button>
+   <button class="mode" role="tab" aria-selected="false" data-m="2"><b>Filaire</b><span>Jack 3,5 mm</span></button>
+  </div>
+  <div class="panel" role="tabpanel" aria-live="polite">
+   <svg id="mico" viewBox="0 0 120 120"></svg>
+   <div><h3 id="mt"></h3><p id="md"></p><div class="tags" id="mg"></div></div>
+  </div>
+ </section>
+
+ <section>
+  <h2>Ce qui fait la différence</h2>
+  <p class="sub">Les points qui comptent en partie classée, avant les détails de la fiche technique.</p>
+  <div class="feats">
+   <div class="feat"><div class="ico">◉</div><h3>Graphène 50 mm</h3><p>Des transducteurs en graphène de 50 mm pour un rendu précis des pas, des tirs et des détails.</p></div>
+   <div class="feat"><div class="ico">◎</div><h3>DTS Headphone:X 2.0</h3><p>Audio spatial pour situer les sons autour de vous. Sur PC, via G HUB.</p></div>
+   <div class="feat"><div class="ico">⌁</div><h3>Micro Blue VO!CE</h3><p>Micro cardioïde détachable, avec les filtres Blue VO!CE pour une voix claire.</p></div>
+   <div class="feat"><div class="ico">▲</div><h3>Aluminium et acier</h3><p>Structure métallique de 345 g et charnières pivotantes pour un bon maintien.</p></div>
+   <div class="feat"><div class="ico">◐</div><h3>Mousse à mémoire de forme</h3><p>Deux jeux de coussinets inclus : similicuir et velours.</p></div>
+   <div class="feat"><div class="ico">⚡</div><h3>Jusqu'à 50 h</h3><p>De quoi enchaîner les sessions sans fil avant de recharger.</p></div>
+  </div>
+ </section>
+
+ <section>
+  <h2>Compatible</h2>
+  <p class="sub">Passez d'une plateforme à l'autre sans changer de casque.</p>
+  <div class="compat"><div>PC</div><div>PS5</div><div>PS4</div><div>Switch</div><div>Mobile</div></div>
+ </section>
+
+ <section>
+  <h2>Fiche technique</h2>
+  <table>
+   <tr><th>Référence</th><td>981-001263</td></tr>
+   <tr><th>Transducteurs</th><td>Graphène, 50 mm</td></tr>
+   <tr><th>Audio spatial</th><td>DTS Headphone:X 2.0 (PC via G HUB)</td></tr>
+   <tr><th>Autonomie</th><td>Jusqu'à 50 h sans fil</td></tr>
+   <tr><th>Connexion</th><td>LIGHTSPEED 2,4 GHz (jusqu'à 30 m), Bluetooth, filaire Jack 3,5 mm</td></tr>
+   <tr><th>Micro</th><td>Détachable, cardioïde, Blue VO!CE</td></tr>
+   <tr><th>Poids</th><td>345 g</td></tr>
+   <tr><th>Structure</th><td>Aluminium et acier, charnières pivotantes</td></tr>
+   <tr><th>Coussinets</th><td>Mousse à mémoire de forme ; similicuir et velours inclus</td></tr>
+   <tr><th>Compatibilité</th><td>PC, PS5, PS4, Switch, mobile</td></tr>
+  </table>
+ </section>
+
+ <section id="achat">
+  <div class="final">
+   <h2>Prêt pour la prochaine partie ?</h2>
+   <p class="sub" style="margin:0 auto">Logitech G PRO X 2 LIGHTSPEED · Réf. 981-001263</p>
+   <div class="price" style="justify-content:center;margin:16px 0 0"><strong>229,99 €</strong><small>Prix indicatif</small></div>
+   <a class="btn" href="#achat">Ajouter au panier</a>
+  </div>
+ </section>
+</div>
+<footer><div class="wrap">Page de démonstration. Prix indicatif, susceptible de varier selon le revendeur.</div></footer>
+
+<script>
+const M=[
+ {t:"LIGHTSPEED 2,4 GHz",d:"La connexion sans fil pensée pour le jeu, via le récepteur LIGHTSPEED. Portée jusqu'à 30 m.",g:["Sans fil","2,4 GHz","Jusqu'à 30 m","Jusqu'à 50 h"],
+  s:'<circle cx="60" cy="80" r="6" fill="#00e0ff"/><path d="M42 62a26 26 0 0 1 36 0M30 50a42 42 0 0 1 60 0M18 38a58 58 0 0 1 84 0" fill="none" stroke="#00e0ff" stroke-width="5" stroke-linecap="round"/>'},
+ {t:"Bluetooth",d:"Pour le mobile et les appareils compatibles Bluetooth, sans récepteur.",g:["Sans fil","Mobile","Sans récepteur"],
+  s:'<path d="M40 38l40 40-20 18V24l20 18-40 40" fill="none" stroke="#00e0ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>'},
+ {t:"Filaire Jack 3,5 mm",d:"Branchez le câble Jack 3,5 mm pour jouer en filaire sur tout appareil équipé.",g:["Filaire","Jack 3,5 mm","PC · Console · Mobile"],
+  s:'<rect x="52" y="14" width="16" height="44" rx="4" fill="#00e0ff"/><rect x="56" y="58" width="8" height="30" fill="#9aa2ad"/><path d="M60 88v18" stroke="#9aa2ad" stroke-width="4"/><path d="M56 70h8M56 78h8" stroke="#0a0b0d" stroke-width="2"/>'}
+];
+const tabs=document.querySelectorAll('.mode');
+function show(i){
+ tabs.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ const m=M[i];
+ document.getElementById('mt').textContent=m.t;
+ document.getElementById('md').textContent=m.d;
+ document.getElementById('mico').innerHTML=m.s;
+ document.getElementById('mg').innerHTML=m.g.map(x=>'<span class="tag">'+x+'</span>').join('');
+}
+tabs.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+show(0);
+</script>
+</body>
+</html>

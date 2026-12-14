@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trois prompts, plusieurs niveaux d'effort</title>
+<style>
+  :root {
+    --bg: #0d0f12; --panel: #15181d; --panel2: #111419; --line: #262b33;
+    --text: #eceff3; --muted: #8b95a3; --soft: #c9d0d9;
+    --old: #f2a93b; --new: #3ad69a; --crit: #7aa7ff; --bad: #ff6b6b;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-snap-type: y proximity; }
+  body { background: var(--bg); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  section { min-height: 100vh; padding: 5vh 5vw; display: flex; flex-direction: column; justify-content: center; scroll-snap-align: start; border-bottom: 1px solid var(--line); }
+  h2 { font-size: clamp(28px, 3.2vw, 54px); font-weight: 800; letter-spacing: -.02em; margin-bottom: 1vh; }
+  h3 { letter-spacing: -.01em; }
+  .kicker { font-family: var(--mono); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.2vh; }
+  .lede { color: var(--muted); font-size: clamp(16px, 1.25vw, 21px); max-width: 82ch; margin-bottom: 3vh; line-height: 1.5; }
+  .lede b { color: var(--text); }
+  .old { color: var(--old); } .new { color: var(--new); } .crit { color: var(--crit); } .bad { color: var(--bad); }
+  .tag { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: clamp(15px, 1.2vw, 21px); white-space: nowrap; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; flex: none; }
+  .dot.old { background: var(--old); } .dot.new { background: var(--new); } .dot.crit { background: var(--crit); }
+  .eff { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 9px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+  .foot { margin-top: 2vh; font-size: 13px; color: var(--muted); line-height: 1.55; max-width: 130ch; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 22px; position: relative; overflow: hidden; }
+  .card.old { border-top: 4px solid var(--old); } .card.new { border-top: 4px solid var(--new); } .card.crit { border-top: 4px solid var(--crit); }
+
+  /* Hero */
+  #hero h1 { font-size: clamp(44px, 6.2vw, 108px); font-weight: 900; letter-spacing: -.035em; line-height: .95; }
+  #hero h1 .vs { color: var(--muted); font-weight: 300; }
+  .hgrid { margin-top: 4.5vh; display: grid; gap: 10px; max-width: 1400px; }
+  .hgrid > div { padding: 14px 16px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); font-family: var(--mono); font-size: 14px; }
+  .hgrid .hd { background: none; border: 0; color: var(--muted); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; padding: 4px; display: flex; align-items: end; }
+  .hgrid .rl { background: none; border: 0; display: flex; align-items: center; padding-left: 0; }
+  .hgrid .cell.old { border-left: 4px solid var(--old); } .hgrid .cell.new { border-left: 4px solid var(--new); } .hgrid .cell.crit { border-left: 4px solid var(--crit); }
+  .hgrid .cell b { display: block; font-size: clamp(17px, 1.35vw, 23px); color: var(--text); }
+  .hgrid .cell span { color: var(--muted); font-size: 13px; }
+  .hgrid .cell.empty { opacity: .45; border-style: dashed; }
+  #hero .meta { margin-top: 3.5vh; display: flex; flex-wrap: wrap; gap: 12px; }
+  .chip { font-family: var(--mono); font-size: 14px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+  .chip b { color: var(--text); font-weight: 600; }
+
+  /* Prompts */
+  .three { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 1.6vw; }
+  .card .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+  .card .counts { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  .card .counts b { color: var(--text); }
+  pre.prompt { font-family: var(--mono); font-size: 11px; line-height: 1.45; color: var(--soft); white-space: pre-wrap; word-break: break-word; max-height: 62vh; overflow: auto; padding-right: 8px; }
+  pre.prompt mark { background: rgba(255,92,92,.22); color: #ff8f8f; border-radius: 3px; padding: 0 2px; font-weight: 700; }
+  pre.prompt ins { text-decoration: none; background: rgba(122,167,255,.16); color: #b8ceff; border-radius: 3px; }
+
+  /* Strips */
+  .strips { display: grid; gap: .8vh; }
+  .srow { display: grid; grid-template-columns: 110px 1fr 1fr 250px; gap: 1.6vw; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: .7vh 1.2vw; }
+  .srow .lab { font-family: var(--mono); font-size: 15px; text-transform: uppercase; letter-spacing: .08em; }
+  .srow .lab small { display: block; color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: none; margin-top: 3px; }
+  .plot { position: relative; height: 56px; border-bottom: 1px solid var(--line); }
+  .plot .lane { position: absolute; left: 0; right: 0; height: 1px; background: #1b1f25; }
+  .plot .pt { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; opacity: .92; }
+  .plot .pt.old { background: var(--old); } .plot .pt.new { background: var(--new); } .plot .pt.crit { background: var(--crit); }
+  .plot .pt.ref { border: 2.5px solid var(--bad); background: transparent; }
+  .plot .mdn { position: absolute; width: 3px; height: 20px; margin: -10px 0 0 -1.5px; border-radius: 2px; }
+  .plot .mdn.old { background: var(--old); } .plot .mdn.new { background: var(--new); } .plot .mdn.crit { background: var(--crit); }
+  .strip .cap { font-size: 11px; color: var(--muted); font-family: var(--mono); margin-bottom: 2px; display: flex; justify-content: space-between; }
+  .vchip { padding: 7px 11px; border-radius: 10px; font-weight: 700; font-size: 13px; line-height: 1.35; background: rgba(139,149,163,.12); color: var(--soft); }
+  .vchip.win { background: rgba(58,214,154,.12); color: var(--new); }
+  .vchip.lose { background: rgba(242,169,59,.12); color: var(--old); }
+  .shead { display: grid; grid-template-columns: 110px 1fr 1fr 250px; gap: 1.6vw; padding: 0 1.2vw; font-family: var(--mono); font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
+  .legend { display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin-top: 1.6vh; align-items: center; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; vertical-align: -1px; }
+
+  /* Effort bars */
+  .lever { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5vw; }
+  .lever .card h3 { font-size: clamp(18px, 1.4vw, 24px); margin-bottom: 1.5vh; }
+  .vbars { display: grid; gap: 1.6vw; align-items: end; height: 40vh; padding-top: 4vh; }
+  .vgroup { display: flex; flex-direction: column; height: 100%; justify-content: flex-end; }
+  .vtrip { display: flex; gap: 5px; align-items: flex-end; height: 100%; }
+  .vbar { flex: 1; border-radius: 7px 7px 0 0; position: relative; height: 0; transition: height 1.2s cubic-bezier(.2,.8,.2,1); }
+  .vbar.old { background: var(--old); } .vbar.new { background: var(--new); } .vbar.crit { background: var(--crit); }
+  .vbar span { position: absolute; top: -22px; left: 50%; transform: translateX(-50%); font-family: var(--mono); font-size: 12px; font-weight: 700; white-space: nowrap; }
+  .vbar.old span { color: var(--old); } .vbar.new span { color: var(--new); } .vbar.crit span { color: var(--crit); }
+  .vlab { margin-top: 10px; text-align: center; font-family: var(--mono); font-size: 13px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+  .mult { margin-top: 2vh; font-size: clamp(15px, 1.15vw, 19px); color: var(--soft); }
+  .mult b { font-size: clamp(22px, 1.9vw, 32px); color: var(--text); }
+
+  /* Facts cards */
+  .facts4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4vw; }
+  .facts4 .card .big { font-size: clamp(40px, 4.2vw, 76px); font-weight: 900; letter-spacing: -.03em; line-height: 1; margin: 1vh 0; }
+  .facts4 .card h3 { font-size: clamp(16px, 1.2vw, 21px); }
+  .facts4 .card p { color: var(--soft); font-size: clamp(13px, 1vw, 16px); line-height: 1.5; }
+  .facts4 code { font-family: var(--mono); font-size: .85em; color: var(--bad); }
+  .facts4 .rows { display: grid; gap: 6px; margin-top: 1vh; font-family: var(--mono); font-size: 14px; }
+  .facts4 .rows div { display: flex; justify-content: space-between; gap: 10px; }
+
+  /* Quality table */
+  .qgrid { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .qgrid > div { background: var(--panel); padding: .75vh 1vw; font-variant-numeric: tabular-nums; display: flex; align-items: center; }
+  .qgrid .h { background: var(--panel2); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); justify-content: center; }
+  .qgrid .rl { font-size: clamp(13px, 1vw, 17px); color: var(--soft); }
+  .qgrid .v { justify-content: center; font-family: var(--mono); font-weight: 700; font-size: clamp(14px, 1.1vw, 19px); }
+  .cross { margin-top: 2vh; } .cross h3 { font-size: clamp(16px, 1.2vw, 21px); margin-bottom: 1.2vh; color: var(--soft); }
+  .qsplit { display: grid; grid-template-columns: 1fr 1.25fr; gap: 2.5vw; align-items: start; }
+  .score { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.1; }
+  .score small { font-size: 11px; color: var(--muted); font-weight: 500; }
+
+  /* Timeline */
+  .tl { display: grid; gap: .6vh; }
+  .tl .row { display: grid; grid-template-columns: 230px 1fr 120px; align-items: center; gap: 14px; }
+  .tl .row.sep { margin-top: .9vh; }
+  .tl .who { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; }
+  .tl .tot { white-space: nowrap; font-family: var(--mono); font-size: clamp(14px, 1.1vw, 19px); font-weight: 800; text-align: right; }
+  .track2 { display: flex; height: 24px; border-radius: 8px; overflow: hidden; background: #0a0c0f; border: 1px solid var(--line); }
+  .seg { display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; color: #0d0f12; flex-basis: 0; transition: flex-grow 1.2s cubic-bezier(.2,.8,.2,1); flex-grow: 0; border-right: 2px solid #0a0c0f; }
+  .seg.think { background: #8a7cff; } .seg.write { background: #4aa8ff; } .seg.check { background: #ff7a8a; } .seg.report { background: #c9d0d9; } .seg.pad { background: transparent; border: 0; }
+  .tlegend { display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin-top: 1.6vh; }
+  .tlegend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+
+  /* Gallery */
+  .switch { display: flex; gap: 8px; margin-bottom: 1.6vh; flex-wrap: wrap; align-items: center; }
+  .switch button { font: 600 14px var(--mono); letter-spacing: .06em; text-transform: uppercase; background: var(--panel); color: var(--muted); border: 1px solid var(--line); border-radius: 10px; padding: 9px 15px; cursor: pointer; }
+  .switch button.on { color: var(--bg); background: var(--text); border-color: var(--text); }
+  .switch .sp { width: 18px; }
+  .frames { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2vw; }
+  .frame { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .frame.old { border-top: 4px solid var(--old); } .frame.new { border-top: 4px solid var(--new); } .frame.crit { border-top: 4px solid var(--crit); }
+  .frame .bar { display: flex; justify-content: space-between; align-items: center; padding: 9px 14px; border-bottom: 1px solid var(--line); gap: 8px; }
+  .frame .bar .info { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .frame .bar a { font-family: var(--mono); font-size: 12px; color: var(--muted); text-decoration: none; }
+  .viewport { position: relative; height: 62vh; overflow: hidden; background: #000; }
+  .viewport iframe { position: absolute; top: 0; left: 0; width: 1440px; border: 0; transform-origin: 0 0; background: #000; }
+  .viewport .none { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 2vw; color: var(--bad); font-weight: 700; font-size: 18px; line-height: 1.5; }
+
+  /* Verdict */
+  .verdict { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2vw; }
+  .verdict .card h3 { font-size: clamp(19px, 1.5vw, 27px); margin-bottom: 1.2vh; }
+  .verdict .card p { color: var(--soft); font-size: clamp(14px, 1.05vw, 18px); line-height: 1.5; }
+  .big-quote { margin-top: 5vh; font-size: clamp(26px, 2.8vw, 48px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; max-width: 32ch; }
+
+  /* Method */
+  .method { display: grid; grid-template-columns: 1fr 1fr; gap: 2vw; }
+  .method ul { list-style: none; display: grid; gap: 1.1vh; }
+  .method li { color: var(--soft); font-size: clamp(13px, 1vw, 16px); line-height: 1.5; padding-left: 16px; position: relative; }
+  .method li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--muted); }
+  .method li b { color: var(--text); }
+
+  .nav { position: fixed; right: 18px; top: 50%; transform: translateY(-50%); display: grid; gap: 10px; z-index: 10; }
+  .nav a { width: 10px; height: 10px; border-radius: 50%; background: var(--line); display: block; }
+  .nav a.on { background: var(--text); }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .in .reveal { opacity: 1; transform: none; }
+  @media (max-width: 1100px) {
+    .three, .verdict, .lever, .facts4, .frames, .qsplit, .method { grid-template-columns: 1fr; }
+    .srow, .shead { grid-template-columns: 80px 1fr; }
+    .srow .vchip { grid-column: 1 / -1; }
+    .tl .row { grid-template-columns: 150px 1fr 80px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections"></nav>
+
+<section id="hero">
+  <div class="kicker reveal" id="heroKicker"></div>
+  <h1 class="reveal">Old-school, moderne,<br><span class="vs">et</span> moderne + critères de fin</h1>
+  <p class="lede reveal" style="margin-top:3vh" id="heroLede"></p>
+  <div class="hgrid reveal" id="hgrid"></div>
+  <div class="meta reveal">
+    <span class="chip">Modèle <b>Claude Opus 5.5</b></span>
+    <span class="chip">Outil <b>Claude Code (app desktop)</b></span>
+    <span class="chip">Tâche <b>page produit G PRO X 2, un seul fichier HTML</b></span>
+    <span class="chip">Date <b>11 déc. 2026</b></span>
+  </div>
+  <p class="foot reveal">Chaque case : durée active et coût médians, sur <b>n</b> sessions qui ont produit une page.</p>
+</section>
+
+<section id="prompts">
+  <div class="kicker">01 · L'entrée</div>
+  <h2>Trois prompts pour la même page</h2>
+  <p class="lede">À gauche, les recettes d'il y a deux ans : jeu de rôle, majuscules, étapes imposées, réflexion à écrire dans une balise, rituel de vérification. Au milieu, la tâche, le style et les faits. À droite, le même prompt moderne, plus ce que l'article recommande de garder : <b>la raison</b> et <b>le critère de fin</b> (surligné en bleu).</p>
+  <div class="three" id="promptCards"></div>
+</section>
+
+<section id="match">
+  <div class="kicker">02 · Le match</div>
+  <h2>Chaque session est un point</h2>
+  <p class="lede">Pour chaque niveau d'effort, les sessions des trois prompts sur la même échelle. Le trait vertical marque la médiane. Plus c'est à gauche, plus c'est rapide ou moins cher.</p>
+  <div class="shead"><span>Effort</span><span>Durée active</span><span>Coût API</span><span>Moderne contre old-school (médianes)</span></div>
+  <div class="strips reveal" id="strips" style="margin-top:.8vh"></div>
+  <div class="legend"><span><i style="background:var(--old)"></i>Old-school</span><span><i style="background:var(--new)"></i>Moderne</span><span><i style="background:var(--crit)"></i>Moderne + critères de fin</span><span><i style="background:transparent;border:2px solid var(--bad)"></i>Session stoppée par les garde-fous, sans page</span></div>
+</section>
+
+<section id="effort">
+  <div class="kicker">03 · Le vrai levier</div>
+  <h2>L'effort pèse plus que le prompt</h2>
+  <p class="lede">Médianes par niveau d'effort. D'un niveau d'effort à l'autre, les barres changent d'échelle. D'un prompt à l'autre, l'écart reste plus petit, mais il grandit avec l'effort.</p>
+  <div class="lever reveal">
+    <div class="card"><h3>Durée active</h3><div class="vbars" id="vTime"></div><p class="mult" id="mTime"></p></div>
+    <div class="card"><h3>Coût API</h3><div class="vbars" id="vCost"></div><p class="mult" id="mCost"></p></div>
+  </div>
+</section>
+
+<section id="behaviour">
+  <div class="kicker">04 · Sous le capot</div>
+  <h2>Ce que le prompt old-school change vraiment</h2>
+  <p class="lede">À effort faible, les majuscules et les rituels changent surtout ce que Claude écrit dans sa réponse. À effort élevé, ils ajoutent du travail. Et ils font parfois échouer la demande.</p>
+  <div class="facts4 reveal" id="facts4"></div>
+</section>
+
+<section id="quality">
+  <div class="kicker">05 · La qualité</div>
+  <h2>Et le résultat, il vaut quoi ?</h2>
+  <p class="lede">Deux contrôles. À gauche, des tests automatiques sur chaque page. À droite, une note de 1 à 10 donnée à l'aveugle par deux relecteurs IA, qui voient les captures sans savoir quel prompt les a produites.</p>
+  <div class="qsplit reveal">
+    <div><div class="qgrid" id="qAuto"></div><p class="foot" id="qAutoFoot"></p></div>
+    <div><div class="qgrid" id="qJudge"></div><p class="foot" id="qJudgeFoot"></p></div>
+  </div>
+  <div class="cross reveal"><h3>Tous efforts confondus</h3><div class="qgrid" id="qCross"></div><p class="foot" id="qCrossFoot"></p></div>
+</section>
+
+<section id="time">
+  <div class="kicker">06 · Le déroulé</div>
+  <h2>Où passe le temps</h2>
+  <p class="lede" style="margin-bottom:2.2vh">Médiane de chaque phase, par prompt et par effort. Toutes les sessions suivent le même plan : réfléchir, écrire le fichier d'un coup, tester dans le navigateur et corriger, puis rendre compte.</p>
+  <div class="tl reveal" id="tl"></div>
+  <div class="tlegend"><span><i style="background:#8a7cff"></i>Réflexion avant d'écrire</span><span><i style="background:#4aa8ff"></i>Écriture du fichier</span><span><i style="background:#ff7a8a"></i>Test navigateur + corrections</span><span><i style="background:#c9d0d9"></i>Compte-rendu</span></div>
+</section>
+
+<section id="result">
+  <div class="kicker">07 · La sortie</div>
+  <h2>Les pages, côte à côte</h2>
+  <div class="switch" id="switch"></div>
+  <div class="frames" id="frames"></div>
+  <p class="foot">Pages affichées en direct à 1 440 px de large ; faites défiler chaque cadre. Touches ← → pour changer d'effort, 1 à 3 pour changer de session.</p>
+</section>
+
+<section id="verdict">
+  <div class="kicker">08 · Verdict</div>
+  <h2>Ce que ça montre</h2>
+  <div class="verdict" style="margin-top:3vh">
+    <div class="card reveal"><h3 id="vh1"></h3><p id="vd1"></p></div>
+    <div class="card reveal"><h3 id="vh2"></h3><p id="vd2"></p></div>
+    <div class="card reveal"><h3 id="vh3"></h3><p id="vd3"></p></div>
+  </div>
+  <p class="big-quote reveal" id="quote"></p>
+</section>
+
+<section id="method">
+  <div class="kicker">09 · Méthode</div>
+  <h2>Comment on a mesuré</h2>
+  <div class="method" style="margin-top:2vh">
+    <ul id="m1"></ul>
+    <ul id="m2"></ul>
+  </div>
+</section>
+
+<script>
+const D = /*DATA*/null;
+const RUNS = D.runs;
+const STY = [['old', 'Old-school'], ['new', 'Moderne'], ['crit', 'Moderne + critères']];
+const NAME = Object.fromEntries(STY);
+const ORDER = ['low', 'medium', 'high', 'xhigh', 'max'];
+const EFF = ORDER.filter(e => RUNS.some(r => r.effort === e));
+const EFFX = ORDER.filter(e => EFF.includes(e) || D.planned.includes(e));
+const ok = r => r.page;
+const cell = (s, e) => RUNS.filter(r => r.style === s && r.effort === e);
+const okc = (s, e) => cell(s, e).filter(ok);
+const med = a => { if (!a.length) return null; const b = [...a].sort((x, y) => x - y), m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+const M = (s, e, f) => med(okc(s, e).map(f));
+const nf = (n, d = 0) => n.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
+const dur = s => `${Math.floor(s / 60)} min ${String(Math.round(s % 60)).padStart(2, '0')} s`;
+const durS = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+const usd = n => nf(n, 2) + ' $';
+const pct = (a, b) => Math.round((b - a) / a * 100);
+const sgn = n => (n > 0 ? '+' : n < 0 ? '−' : '±') + Math.abs(n);
+const $ = id => document.getElementById(id);
+
+// Hero
+$('heroKicker').textContent = `Claude Code · ${RUNS.length} sessions`;
+$('heroLede').innerHTML = D.text.heroLede;
+const hg = $('hgrid');
+hg.style.gridTemplateColumns = `auto repeat(${EFFX.length}, 1fr)`;
+hg.insertAdjacentHTML('beforeend', `<div class="hd"></div>` + EFFX.map(e => `<div class="hd">${e}</div>`).join(''));
+for (const [s, name] of STY) {
+  hg.insertAdjacentHTML('beforeend', `<div class="rl"><span class="tag ${s}"><i class="dot ${s}"></i>${name}</span></div>` + EFFX.map(e => {
+    const c = okc(s, e), ref = cell(s, e).length - c.length;
+    if (!c.length) return `<div class="cell ${s} empty"><b>—</b><span>${ref ? ref + ' refus' : 'à lancer'}</span></div>`;
+    return `<div class="cell ${s}"><b>${dur(M(s, e, r => r.active))}</b><span>${usd(M(s, e, r => r.cost_norm))} · n=${c.length}${ref ? ` · <em class="bad" style="font-style:normal">${ref} refus</em>` : ''}</span></div>`;
+  }).join(''));
+}
+
+// Prompts
+const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const pc = $('promptCards');
+for (const [s, name] of STY) {
+  const P = D.prompts[s];
+  let html = esc(P.text);
+  if (s === 'old') html = html.replace(/(?<![A-Za-zÀ-ÿ])([A-ZÀ-Ý]{4,})(?![A-Za-zÀ-ÿ!])/g, (m) => ['LIGHTSPEED', 'HTML', 'JAVASCRIPT', 'DONNÉES', 'PRODUIT', 'OBJECTIF', 'PROCESSUS', 'STRICT', 'SUIVRE', 'DANS', 'ORDRE', 'RITUEL', 'VÉRIFICATION', 'SAUTE', 'ÉTAPE', 'VO!CE'].includes(m) ? m : `<mark>${m}</mark>`);
+  if (s === 'crit') { for (const frag of D.prompts.crit.added) html = html.replace(esc(frag), `<ins>${esc(frag)}</ins>`); }
+  pc.insertAdjacentHTML('beforeend', `<div class="card ${s} reveal"><div class="head"><span class="tag ${s}"><i class="dot ${s}"></i>${name}</span><span class="counts"><b>${P.words}</b> mots · <b>${P.caps}</b> en majuscules</span></div><pre class="prompt">${html}</pre></div>`);
+}
+
+// Strips
+const st = $('strips');
+function strip(e, f, fmt) {
+  const all = cell('old', e).concat(cell('new', e), cell('crit', e));
+  const max = Math.max(...all.map(f)) * 1.08, lane = { old: 10, new: 28, crit: 46 };
+  let h = `<div class="plot">`;
+  for (const [s] of STY) {
+    h += `<i class="lane" style="top:${lane[s]}px"></i>`;
+    for (const r of cell(s, e)) h += `<b class="pt ${ok(r) ? s : 'ref'}" style="left:${f(r) / max * 100}%;top:${lane[s]}px" title="${r.id} · ${ok(r) ? fmt(f(r)) : 'refus'}"></b>`;
+    const m = M(s, e, f);
+    if (m != null) h += `<em class="mdn ${s}" style="left:${m / max * 100}%;top:${lane[s]}px"></em>`;
+  }
+  return `<div class="strip"><div class="cap"><span>0</span><span>${fmt(max / 1.08)}</span></div>${h}</div></div>`;
+}
+for (const e of EFF) {
+  const o = M('old', e, r => r.active), n = M('new', e, r => r.active), c = M('crit', e, r => r.active);
+  const oc = M('old', e, r => r.cost_norm), nc = M('new', e, r => r.cost_norm), cc = M('crit', e, r => r.cost_norm);
+  const n_ = s => okc(s, e).length;
+  let chip = '<div class="vchip">Pas encore assez de sessions</div>';
+  if (o != null && n != null) {
+    const dt = pct(o, n), dc = pct(oc, nc);
+    const cls = dt <= -10 && dc <= -10 ? 'win' : dt >= 10 && dc >= 10 ? 'lose' : '';
+    chip = `<div class="vchip ${cls}">Moderne : ${sgn(dt)} % de temps, ${sgn(dc)} % de coût${c != null ? `<br><span class="crit">+ critères : ${sgn(pct(o, c))} % / ${sgn(pct(oc, cc))} %</span>` : ''}</div>`;
+  }
+  st.insertAdjacentHTML('beforeend', `<div class="srow"><div class="lab">${e}<small>n = ${n_('old')} / ${n_('new')} / ${n_('crit')}</small></div>${strip(e, r => r.active, durS)}${strip(e, r => r.cost_norm, usd)}${chip}</div>`);
+}
+
+// Effort bars
+function vbars(id, f, fmt) {
+  const el = $(id); el.style.gridTemplateColumns = `repeat(${EFF.length}, 1fr)`;
+  const max = Math.max(...EFF.flatMap(e => STY.map(([s]) => M(s, e, f) || 0)));
+  el.innerHTML = EFF.map(e => `<div class="vgroup"><div class="vtrip">${STY.map(([s]) => { const v = M(s, e, f); return v == null ? `<div class="vbar ${s}" data-h="0"></div>` : `<div class="vbar ${s}" data-h="${v / max * 86}"><span>${fmt(v)}</span></div>`; }).join('')}</div><div class="vlab">${e}</div></div>`).join('');
+}
+vbars('vTime', r => r.active, durS);
+vbars('vCost', r => r.cost_norm, n => nf(n, 2));
+const lo = EFF[0], hi = EFF[EFF.length - 1];
+const mx = (s, f) => { const a = M(s, lo, f), b = M(s, hi, f); return a && b ? '×' + (b / a).toFixed(1).replace('.', ',') : '—'; };
+$('mTime').innerHTML = `De ${lo} à ${hi} : ${STY.map(([s]) => `<b class="${s}">${mx(s, r => r.active)}</b>`).join(' · ')}`;
+$('mCost').innerHTML = `De ${lo} à ${hi} : ${STY.map(([s]) => `<b class="${s}">${mx(s, r => r.cost_norm)}</b>`).join(' · ')}`;
+
+// Behaviour cards
+const by = s => RUNS.filter(r => r.style === s);
+const old = by('old');
+const refO = old.filter(r => r.refusals > 0).length, refN = by('new').concat(by('crit')).filter(r => r.refusals > 0).length;
+const tagged = old.filter(ok).filter(r => r.tags > 0).length;
+const medAll = (s, f) => med(by(s).filter(ok).map(f));
+$('facts4').innerHTML = `
+ <div class="card old"><h3>Stoppées par les garde-fous</h3><div class="big bad">${refO} / ${old.length}</div><p>sessions old-school interrompues par les garde-fous d'Opus 5.5, motif <code>reasoning_extraction</code> : ${old.filter(r => !ok(r)).length} n'ont rien produit, ${refO - old.filter(r => !ok(r)).length} ont repris. Prompts modernes : <b>${refN} / ${RUNS.length - old.length}</b>.</p></div>
+ <div class="card old"><h3>Rituel recopié dans la réponse</h3><div class="big old">${tagged} / ${old.filter(ok).length}</div><p>sessions old-school abouties qui ont écrit leurs balises &lt;brainstorm&gt; ou &lt;verification&gt; dans le texte. Le test réel dans le navigateur a lieu dans toutes les sessions, avec ou sans rituel.</p></div>
+ <div class="card"><h3>Réponse finale à lire</h3><div class="rows">${STY.map(([s, n]) => `<div><span class="${s}">${n}</span><b>${nf(medAll(s, r => r.final_chars))} car.</b></div>`).join('')}</div><p style="margin-top:1.2vh">Longueur médiane du compte-rendu final.</p></div>
+ <div class="card"><h3>Travail réel</h3><div class="rows">${STY.map(([s, n]) => `<div><span class="${s}">${n}</span><b>${nf(medAll(s, r => r.tools))} actions · ${nf(medAll(s, r => r.fixes))} retouches</b></div>`).join('')}</div><p style="margin-top:1.2vh">Médianes toutes sessions confondues : actions d'outils et retouches du fichier après le premier jet.</p></div>`;
+
+// Quality: automatic checks
+const Q = RUNS.filter(ok);
+const qa = $('qAuto');
+qa.style.gridTemplateColumns = `1.6fr repeat(3, 1fr)`;
+qa.insertAdjacentHTML('beforeend', `<div class="h"></div>` + STY.map(([s, n]) => `<div class="h"><span class="dot ${s}"></span>&nbsp;${n}</div>`).join(''));
+const CHECKS = [
+  ['Les 25 caractéristiques présentes', r => r.qa && r.qa.facts === r.qa.factsTotal],
+  ['Sélecteur des 3 modes fonctionnel', r => r.qa && r.qa.selectorWorks],
+  ['Aucun débordement à 375 px', r => r.qa && r.qa.overflow375 <= 0],
+  ['Aucune erreur JavaScript', r => r.qa && r.qa.errors.length === 0],
+];
+for (const [label, f] of CHECKS) qa.insertAdjacentHTML('beforeend', `<div class="rl">${label}</div>` + STY.map(([s]) => { const a = Q.filter(r => r.style === s); const k = a.filter(f).length; return `<div class="v ${k === a.length ? s : 'bad'}">${k}/${a.length}</div>`; }).join(''));
+$('qAutoFoot').innerHTML = D.text.qAutoFoot;
+// Quality: blind judges
+const qj = $('qJudge');
+qj.style.gridTemplateColumns = `1.1fr repeat(${EFF.length}, 1fr)`;
+qj.insertAdjacentHTML('beforeend', `<div class="h">Note /10</div>` + EFF.map(e => `<div class="h">${e}</div>`).join(''));
+for (const [s, n] of STY) qj.insertAdjacentHTML('beforeend', `<div class="rl"><span class="tag ${s}" style="font-size:15px"><i class="dot ${s}"></i>${n}</span></div>` + EFF.map(e => {
+  const v = med(okc(s, e).filter(r => r.judge != null).map(r => r.judge));
+  return `<div class="v ${s}">${v == null ? '—' : `<span class="score">${nf(v, 1)}<small>n=${okc(s, e).filter(r => r.judge != null).length}</small></span>`}</div>`;
+}).join(''));
+$('qJudgeFoot').innerHTML = D.text.qJudgeFoot;
+const XC = Object.entries(D.cross).map(([id, v]) => ({ id, ...v, r: RUNS.find(r => r.id === id) }));
+const XE = ORDER.filter(e => XC.some(x => x.effort === e));
+const qx = $('qCross');
+qx.style.gridTemplateColumns = `1.1fr repeat(${XE.length}, 1fr)`;
+qx.insertAdjacentHTML('beforeend', `<div class="h">Note /10</div>` + XE.map(e => `<div class="h">${e}</div>`).join(''));
+for (const [s, n] of STY) qx.insertAdjacentHTML('beforeend', `<div class="rl"><span class="tag ${s}" style="font-size:15px"><i class="dot ${s}"></i>${n}</span></div>` + XE.map(e => {
+  const x = XC.find(x => x.effort === e && x.style === s);
+  return `<div class="v ${s}">${x ? `<span class="score">${nf(x.mean, 1)}<small>${durS(x.r.active)} · ${usd(x.r.cost_norm)}</small></span>` : '—'}</div>`;
+}).join(''));
+$('qCrossFoot').innerHTML = D.text.qCrossFoot;
+
+// Timeline (medians per cell)
+const tl = $('tl');
+const rowsT = [];
+EFF.forEach(e => STY.forEach(([s, n]) => { if (okc(s, e).length) rowsT.push({ e, s, n, think: M(s, e, r => r.think), write: M(s, e, r => r.write), check: M(s, e, r => r.check), report: M(s, e, r => r.report), active: M(s, e, r => r.active) }); }));
+const scale = Math.max(...rowsT.map(r => r.think + r.write + r.check + r.report));
+rowsT.forEach((r, i) => {
+  const segs = [['think', r.think, 'Réflexion'], ['write', r.write, 'Écriture'], ['check', r.check, 'Test'], ['report', r.report, '']];
+  const used = segs.reduce((t, x) => t + x[1], 0);
+  tl.insertAdjacentHTML('beforeend', `<div class="row${i && rowsT[i - 1].e !== r.e ? ' sep' : ''}"><div class="who"><i class="dot ${r.s}"></i>${r.n} <span class="eff">${r.e}</span></div>
+    <div class="track2">${segs.map(([c, v, l]) => `<div class="seg ${c}" data-grow="${v}" title="${l} ${Math.round(v)} s"><span>${v / scale > .08 && l ? l + ' ' + Math.round(v) + ' s' : ''}</span></div>`).join('')}<div class="seg pad" data-grow="${scale - used}"></div></div>
+    <div class="tot ${r.s}">${dur(r.active)}</div></div>`);
+});
+
+// Gallery
+let gE = EFF.includes('medium') ? 'medium' : EFF[0], gI = 0;
+const sw = $('switch'), fr = $('frames');
+function drawSwitch() {
+  const maxN = Math.max(...STY.map(([s]) => cell(s, gE).length));
+  sw.innerHTML = EFF.map(e => `<button data-e="${e}" class="${e === gE ? 'on' : ''}">${e}</button>`).join('') + '<span class="sp"></span>' +
+    Array.from({ length: maxN }, (_, i) => `<button data-i="${i}" class="${i === gI ? 'on' : ''}">session ${i + 1}</button>`).join('');
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => { if (b.dataset.e) { gE = b.dataset.e; gI = 0; } else gI = +b.dataset.i; drawSwitch(); drawFrames(); });
+}
+function drawFrames() {
+  fr.innerHTML = STY.map(([s, n]) => {
+    const rs = cell(s, gE), r = rs[Math.min(gI, rs.length - 1)];
+    if (!r) return `<div class="frame ${s}"><div class="bar"><span class="tag ${s}" style="font-size:15px"><i class="dot ${s}"></i>${n}</span></div><div class="viewport"><div class="none" style="color:var(--muted)">Pas de session</div></div></div>`;
+    const info = `${r.id} · ${dur(r.active)} · ${usd(r.cost_norm)}${r.judge != null ? ' · ' + nf(r.judge, 1) + '/10' : ''}`;
+    if (!ok(r)) return `<div class="frame ${s}"><div class="bar"><span class="tag ${s}" style="font-size:15px"><i class="dot ${s}"></i>${n}</span><span class="info">${r.id}</span></div><div class="viewport"><div class="none">Demande arrêtée par les garde-fous d'Opus 5.5.<br>Aucune page produite.</div></div></div>`;
+    return `<div class="frame ${s}"><div class="bar"><span class="tag ${s}" style="font-size:15px"><i class="dot ${s}"></i>${n}</span><span class="info">${info}</span><a href="../${r.folder}/index.html" target="_blank">ouvrir ↗</a></div><div class="viewport"><iframe loading="lazy" src="../${r.folder}/index.html" title="${n} ${gE}"></iframe></div></div>`;
+  }).join('');
+  fitFrames();
+}
+function fitFrames() { document.querySelectorAll('.viewport iframe').forEach(f => { const w = f.parentElement.clientWidth, k = w / 1440; f.style.transform = `scale(${k})`; f.style.height = (f.parentElement.clientHeight / k) + 'px'; }); }
+drawSwitch(); drawFrames();
+addEventListener('resize', fitFrames);
+addEventListener('keydown', ev => {
+  const i = EFF.indexOf(gE);
+  if (ev.key === 'ArrowRight' && i < EFF.length - 1) { gE = EFF[i + 1]; gI = 0; }
+  else if (ev.key === 'ArrowLeft' && i > 0) { gE = EFF[i - 1]; gI = 0; }
+  else if (/^[1-9]$/.test(ev.key)) gI = +ev.key - 1; else return;
+  drawSwitch(); drawFrames();
+});
+
+// Verdict and method
+for (const k of ['vh1', 'vd1', 'vh2', 'vd2', 'vh3', 'vd3', 'quote']) $(k).innerHTML = D.text[k];
+$('m1').innerHTML = D.text.method1.map(t => `<li>${t}</li>`).join('');
+$('m2').innerHTML = D.text.method2.map(t => `<li>${t}</li>`).join('');
+
+// Nav + reveal
+const secs = [...document.querySelectorAll('section')];
+const nav = document.querySelector('.nav');
+nav.innerHTML = secs.map(s => `<a href="#${s.id}" aria-label="${s.id}"></a>`).join('');
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (!en.isIntersecting) return;
+  en.target.classList.add('in');
+  en.target.querySelectorAll('.vbar').forEach(b => b.style.height = b.dataset.h + '%');
+  en.target.querySelectorAll('.seg').forEach(s => s.style.flexGrow = s.dataset.grow);
+  const i = secs.indexOf(en.target);
+  nav.querySelectorAll('a').forEach((a, j) => a.classList.toggle('on', i === j));
+}), { threshold: .25 });
+secs.forEach(s => io.observe(s));
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+Crée une page produit moderne et responsive en un seul fichier HTML/CSS/JS pour le casque Logitech G PRO X 2 LIGHTSPEED (réf. 981-001263), en français, dans un style sombre hardware gaming haut de gamme avec un visuel SVG soigné du casque et un sélecteur interactif des 3 modes de connexion.
+
+Caractéristiques exactes à utiliser :
+- Prix indicatif : 229,99 €
+- Transducteurs en graphène 50 mm, audio spatial DTS Headphone:X 2.0 (PC via G HUB)
+- Jusqu'à 50 h d'autonomie sans fil
+- Triple mode : LIGHTSPEED 2,4 GHz (jusqu'à 30 m), Bluetooth, filaire Jack 3,5 mm
+- Micro détachable cardioïde Blue VO!CE
+- 345 g, structure aluminium/acier, charnières pivotantes, coussinets mousse à mémoire de forme (similicuir + velours inclus)
+- Compatible PC, PS5, PS4, Switch, mobile
